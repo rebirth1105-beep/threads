@@ -112,11 +112,11 @@ h2{margin:0 0 16px;font-size:clamp(28px,4.6vw,42px);line-height:1.3;font-weight:
 .proc>li{position:relative;display:grid;grid-template-columns:64px 1fr;gap:22px;padding-bottom:22px}
 .proc>li:last-child{padding-bottom:0}
 .proc .dot{position:relative;z-index:1;width:64px;height:64px;border-radius:20px;background:#fff;border:2px solid var(--blue);color:var(--blue);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px rgba(47,91,255,.12)}
-.proc>li:nth-child(4) .dot,.proc>li:nth-child(5) .dot{border-color:var(--accent);color:var(--accent);box-shadow:0 6px 16px rgba(226,59,69,.12)}
+.proc>li.p2 .dot{border-color:var(--accent);color:var(--accent);box-shadow:0 6px 16px rgba(226,59,69,.12)}
 .proc .dot .ic{width:28px;height:28px}
 .pcard{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 24px}
 .pcard .when{display:inline-block;font-family:"Inter";font-size:12.5px;font-weight:800;letter-spacing:.06em;color:var(--blue);background:var(--blue-soft);padding:3px 10px;border-radius:999px;margin-bottom:10px}
-.proc>li:nth-child(n+4) .when{color:var(--accent-d);background:var(--accent-soft)}
+.proc>li.p2 .when{color:var(--accent-d);background:var(--accent-soft)}
 .pcard h3{margin:0 0 8px;font-size:21px;font-weight:800;letter-spacing:-.02em}
 .pcard p{margin:0;color:var(--ink2);font-size:15.5px}
 .how{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
@@ -395,6 +395,13 @@ footer{padding:36px 0 110px;font-size:13px;color:var(--ink3);line-height:1.8}
 .kt-call small{display:block;font-size:11px;color:var(--ink3)}
 .kt-call em{font-style:normal;font-size:11px;font-weight:700;color:var(--ink3);white-space:nowrap}
 .kt-call em.on{color:#2d8cff}
+.proc>li.part{display:block;padding:4px 0 18px 86px}
+.proc>li.part.p2{padding-top:18px}
+.pt-tag{display:inline-block;padding:5px 12px;border-radius:999px;background:var(--blue);color:#fff;font-family:Inter,Pretendard,sans-serif;font-size:12.5px;font-weight:800;letter-spacing:.06em}
+.proc>li.part.p2 .pt-tag{background:var(--accent)}
+.proc>li.part b{display:block;margin-top:10px;font-size:clamp(22px,2.6vw,26px);font-weight:800;letter-spacing:-.03em}
+.proc>li.part small{display:block;margin-top:4px;font-size:15px;color:var(--ink2)}
+@media (max-width:760px){.proc>li.part{padding-left:62px}}
 </style>
 </head>
 <body>
@@ -529,8 +536,9 @@ footer{padding:36px 0 110px;font-size:13px;color:var(--ink3);line-height:1.8}
     <div class="wrap">
       <p class="eyebrow">진행 과정</p>
       <h2>30일, 이렇게 진행됩니다</h2>
-      <p class="lede">단계마다 손에 쥐는 결과물이 있습니다. 혼자 고민하는 시간 없이, 정해진 순서대로 계정이 만들어집니다.</p>
+      <p class="lede">1막은 설계해 드리는 <b>컨설팅</b>, 2막은 혼자 서게 만드는 <b>코칭</b>입니다. 단계마다 손에 쥐는 결과물이 있습니다.</p>
       <ol class="proc">
+        <li class="part"><span class="pt-tag">PART 1 · 컨설팅</span><b>설계해 드립니다</b><small>진단부터 컨셉, 기획안까지</small></li>
         <li>
           <div class="dot"><svg class="ic"><use href="#i-search"/></svg></div>
           <div class="pcard">
@@ -560,7 +568,8 @@ footer{padding:36px 0 110px;font-size:13px;color:var(--ink3);line-height:1.8}
             <div class="got"><b><svg class="ic"><use href="#i-check"/></svg>받는 것</b><span>1차 컨설팅 보고서</span><span>글감 리스트</span><span>샘플 글</span></div>
           </div>
         </li>
-        <li>
+        <li class="part p2"><span class="pt-tag">PART 2 · 코칭</span><b>혼자 서게 만듭니다</b><small>30일 무제한 피드백으로 직접 굴리기까지</small></li>
+        <li class="p2">
           <div class="dot"><svg class="ic"><use href="#i-msg"/></svg></div>
           <div class="pcard">
             <div class="ill kt" aria-label="1:1 톡방 피드백 예시 화면"><div class="ph-bar"><b>1:1 코칭 톡방</b><span>예시</span></div><div class="chat"><div class="bub me">오늘 글 초안이에요! 첫 줄이 좀 약한 것 같아요</div><div class="bub you">첫 줄을 질문으로 바꿔볼까요? "종소세, 아직도 미루고 계세요?"</div><div class="bub me">바꿔서 올렸더니 조회수가 어제보다 3배 나왔어요!</div><div class="bub you">좋아요 👏 댓글엔 꼭 답글 달고, 내일은 이 반응 이어서 써봐요</div></div><div class="kt-calls"><div class="kt-call"><span class="kc-ic green"><svg class="ic"><use href="#i-phone"/></svg></span><span><b>보이스톡 통화</b><small>서진욱 코치 · 12:48</small></span><em>통화 종료</em></div><div class="kt-call"><span class="kc-ic blue"><svg class="ic"><use href="#i-video"/></svg></span><span><b>줌 미팅</b><small>프로필 다시 잡기 · 목 21:00</small></span><em class="on">예약됨</em></div></div></div>
@@ -586,7 +595,7 @@ footer{padding:36px 0 110px;font-size:13px;color:var(--ink3);line-height:1.8}
             </details>
           </div>
         </li>
-        <li>
+        <li class="p2">
           <div class="dot"><svg class="ic"><use href="#i-trend"/></svg></div>
           <div class="pcard">
             <span class="when">STEP 5 · 30일 이후</span>
