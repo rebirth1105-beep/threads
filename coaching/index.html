@@ -1,380 +1,362 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="ko">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="스레드 30일 밀착 코칭 2기 · 12월 14일 시작 · 12월 11일 마감 · 5명. 1기 결과: 조회 7.3만 글, 팔로워 23→362명. 30만 원 + 터진 글 생성기.">
-<meta property="og:title" content="스레드 30일 밀착 코칭 2기 · 12/14 시작">
-<meta property="og:description" content="1기 결과: 조회 7.3만 글, 댓글 213개, 팔로워 23→362명. 2기 5명 · 12월 11일 마감 · 30만 원.">
-<meta property="og:type" content="website">
-<style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 <title>스레드 30일 밀착 무제한 코칭</title>
-<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="스레드 계정, 한 달 동안 같이 만듭니다. 1:1 컨설팅 → 프로필 설계 → 맞춤 콘텐츠 보고서 → 30일 1:1 피드백. 2기 12월 14일 시작 · 5명 · 30만 원.">
+<meta property="og:title" content="스레드 30일 밀착 코칭 2기 · 12/14 시작">
+<meta property="og:description" content="계정 설계부터 글감 리스트·샘플 글, 30일 1:1 피드백까지. 1기 결과: 조회 7.3만 글, 팔로워 23→362명.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Serif+KR:wght@600;700;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&display=swap">
 <style>
-  /* layout: 좁은 에디토리얼 컬럼 + 네이비 풀블리드 밴드, 히어로에 30일 달력과 5개 좌석 */
-  :root {
-    --paper:#fbfaf6; --raised:#ffffff;
-    --ink:#14161f; --ink-soft:#565b6b; --ink-faint:#8b8f9c;
-    --line:#e5e2d7; --line-soft:#efece2;
-    --navy:#15264c; --navy-soft:#eef1f7; --on-navy:#f4f6fb; --on-navy-soft:#a9b6d6; --navy-line:rgba(255,255,255,.14);
-    --red:#b31b34; --red-hover:#951327; --red-soft:#f8ece9; --red-line:#e6c4bf; --red-on-navy:#f0b3aa;
-    --sans:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
-    --serif:"Noto Serif KR",Georgia,serif;
-    --num:Georgia,"Times New Roman",serif;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) {
-      --paper:#0b0e16; --raised:#141824;
-      --ink:#e9eaf1; --ink-soft:#a4a9b8; --ink-faint:#6f7484;
-      --line:#262b3a; --line-soft:#1c2130;
-      --navy:#121a30; --navy-soft:#1c2336; --on-navy:#eef1f8; --on-navy-soft:#9fabca; --navy-line:rgba(255,255,255,.12);
-      --red:#e5697c; --red-hover:#d4566a; --red-soft:#2a1820; --red-line:#4a2a30; --red-on-navy:#f0b3aa;
-      color-scheme:dark;
-    }
-  }
-  :root[data-theme="dark"] {
-    --paper:#0b0e16; --raised:#141824;
-    --ink:#e9eaf1; --ink-soft:#a4a9b8; --ink-faint:#6f7484;
-    --line:#262b3a; --line-soft:#1c2130;
-    --navy:#121a30; --navy-soft:#1c2336; --on-navy:#eef1f8; --on-navy-soft:#9fabca; --navy-line:rgba(255,255,255,.12);
-    --red:#e5697c; --red-hover:#d4566a; --red-soft:#2a1820; --red-line:#4a2a30; --red-on-navy:#f0b3aa;
-    color-scheme:dark;
-  }
+:root{
+  color-scheme:light;
+  --bg:#ffffff; --soft:#f5f7fb; --soft2:#eef2f9;
+  --ink:#111827; --ink2:#4b5563; --ink3:#9ca3af;
+  --line:#e5e9f0;
+  --navy:#14254a; --navy2:#1d3466; --on-navy:#f3f6fc; --on-navy2:#a7b5d6;
+  --accent:#e23b45; --accent-d:#c42a34; --accent-soft:#fdecee;
+  --blue:#2f5bff; --blue-soft:#eaf0ff;
+  --font:"Inter","Pretendard Variable","Pretendard",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-weight:500;line-height:1.7;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased;padding-bottom:env(safe-area-inset-bottom,0px)}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+.num{font-family:"Inter",var(--font);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.ic{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
 
-  *,*::before,*::after { box-sizing:border-box; }
-  html { scroll-behavior:smooth; }
-  @media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } *{ transition:none!important; animation:none!important; } }
-  body {
-    margin:0; background:var(--paper); color:var(--ink);
-    font-family:var(--sans); line-height:1.7; word-break:keep-all; overflow-wrap:break-word;
-    -webkit-font-smoothing:antialiased;
-  }
-  body::before { content:""; position:fixed; inset:0 0 auto; height:env(safe-area-inset-top,0px); z-index:70; background:var(--paper); }
-  .fig { font-family:var(--num); font-variant-numeric:tabular-nums; }
+/* topbar */
+.topbar{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:20px;height:60px}
+.brand{font-weight:800;font-size:16px;text-decoration:none;letter-spacing:-.02em;white-space:nowrap}
+.topbar nav{display:flex;gap:18px;margin-left:auto}
+.topbar nav a{font-size:14px;font-weight:600;color:var(--ink2);text-decoration:none;white-space:nowrap}
+.topbar nav a:hover{color:var(--ink)}
+.mini-cta{background:var(--accent);color:#fff;text-decoration:none;font-weight:700;font-size:14px;padding:8px 16px;border-radius:999px;white-space:nowrap}
+@media (max-width:860px){.topbar nav{display:none}.mini-cta{margin-left:auto}}
 
-  /* topbar */
-  .topbar {
-    position:sticky; top:env(safe-area-inset-top,0px); z-index:50;
-    display:flex; align-items:center; gap:16px;
-    padding-block:11px;
-    padding-left:max(16px, env(safe-area-inset-left,0px)); padding-right:max(16px, env(safe-area-inset-right,0px));
-    background:color-mix(in srgb, var(--paper) 92%, transparent); backdrop-filter:blur(12px);
-    border-bottom:1px solid var(--line);
-  }
-  .topbar .brand { font-weight:900; font-size:15.5px; color:var(--ink); text-decoration:none; flex:1; min-width:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-  .topbar nav { display:flex; gap:2px; }
-  .topbar nav a { font-size:13.5px; color:var(--ink-soft); text-decoration:none; padding:6px 10px; border-radius:7px; font-weight:500; white-space:nowrap; }
-  .topbar nav a:hover, .topbar nav a:focus-visible { background:var(--line-soft); color:var(--ink); outline:none; }
-  @media (max-width:760px){ .topbar nav { display:none; } }
-  .mini-cta { flex-shrink:0; background:var(--red); color:#fff; text-decoration:none; font-size:13.5px; font-weight:700; padding:7px 15px; border-radius:8px; }
-  .mini-cta:hover { background:var(--red-hover); }
+/* common */
+section{padding:88px 0}
+.band{background:var(--navy);color:var(--on-navy)}
+.soft{background:var(--soft)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;margin:0 0 14px;font-size:13px;font-weight:700;letter-spacing:.04em;color:var(--accent)}
+.band .eyebrow{color:#ff8a91}
+h2{margin:0 0 16px;font-size:clamp(28px,4.6vw,42px);line-height:1.3;font-weight:800;letter-spacing:-.03em}
+.lede{margin:0 0 40px;font-size:clamp(16px,2vw,18px);color:var(--ink2);max-width:640px}
+.band .lede{color:var(--on-navy2)}
+.foot{margin:22px 0 0;font-size:13px;color:var(--ink3)}
+.band .foot{color:var(--on-navy2)}
 
-  /* layout */
-  .wrap { max-width:720px; margin:0 auto; padding-left:max(20px, env(safe-area-inset-left,0px)); padding-right:max(20px, env(safe-area-inset-right,0px)); }
-  section { padding-block:clamp(52px,9vw,88px); }
-  section + section { border-top:1px solid var(--line-soft); }
-  .eyebrow { display:flex; align-items:center; gap:11px; font-size:12px; font-weight:700; letter-spacing:.16em; color:var(--red); margin:0 0 18px; }
-  .eyebrow::after { content:""; height:1px; width:34px; background:var(--red-line); }
-  h1,h2,h3 { line-height:1.28; letter-spacing:-.02em; text-wrap:balance; margin:0; }
-  h2 { font-size:clamp(23px,4.2vw,32px); font-weight:900; }
-  .lede { font-size:clamp(16px,2.3vw,18px); color:var(--ink-soft); margin:16px 0 0; max-width:60ch; }
-  p { margin:16px 0 0; max-width:62ch; }
-  .accent { color:var(--red); font-weight:700; }
-  .footnote { font-size:12.5px; color:var(--ink-faint); margin:14px 0 0; line-height:1.55; }
+/* buttons */
+.cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:52px;padding:0 24px;border-radius:12px;font-weight:700;font-size:16px;text-decoration:none;background:var(--accent);color:#fff;border:1.5px solid var(--accent);transition:background .15s}
+.btn:hover{background:var(--accent-d);border-color:var(--accent-d)}
+.btn small{font-weight:500;opacity:.85}
+.btn--ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn--ghost:hover{background:var(--soft);border-color:var(--ink3)}
+.band .btn--ghost{color:#fff;border-color:rgba(255,255,255,.3)}
+.band .btn--ghost:hover{background:rgba(255,255,255,.08)}
 
-  .btn { display:inline-flex; align-items:center; gap:8px; background:var(--red); color:#fff; text-decoration:none; font-size:15px; font-weight:700; padding:13px 24px; border-radius:10px; border:1px solid var(--red); }
-  .btn:hover { background:var(--red-hover); border-color:var(--red-hover); }
-  .btn:focus-visible, .mini-cta:focus-visible { outline:2px solid var(--ink); outline-offset:3px; }
-  .btn--ghost { background:transparent; color:var(--ink); border-color:var(--line); }
-  .btn--ghost:hover { background:var(--line-soft); border-color:var(--ink-faint); }
-  .btn--light { background:#fff; color:#15264c; border-color:#fff; }
-  .btn--light:hover { background:#e9edf6; border-color:#e9edf6; }
-  .btn--ghost-light { background:transparent; color:#fff; border-color:rgba(255,255,255,.5); }
-  .btn--ghost-light:hover { background:rgba(255,255,255,.1); border-color:#fff; }
-  .cta-row { display:flex; flex-wrap:wrap; gap:12px; margin-top:28px; align-items:center; }
+/* hero */
+.hero{padding:72px 0 80px;background:linear-gradient(180deg,#fff 0%,var(--soft) 100%)}
+.kicker{display:inline-flex;align-items:center;gap:8px;margin:0 0 22px;padding:7px 14px;border-radius:999px;background:var(--accent-soft);color:var(--accent-d);font-size:14px;font-weight:700}
+.kicker i{width:8px;height:8px;border-radius:50%;background:var(--accent);animation:blink 1.6s infinite}
+@keyframes blink{50%{opacity:.25}}
+.hero h1{margin:0 0 20px;font-size:clamp(36px,7vw,62px);line-height:1.2;font-weight:800;letter-spacing:-.04em}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.promise{margin:0;font-size:clamp(17px,2.2vw,20px);color:var(--ink2);max-width:620px}
+.promise b{color:var(--ink)}
+.gets-label{margin:48px 0 14px;font-size:14px;font-weight:700;color:var(--ink3);letter-spacing:.04em}
+.gets{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.get{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px 22px;box-shadow:0 1px 2px rgba(17,24,39,.04)}
+.get .ib{width:48px;height:48px;border-radius:14px;display:flex;align-items:center;justify-content:center;background:var(--blue-soft);color:var(--blue);margin-bottom:16px}
+.get h3{margin:0 0 6px;font-size:18px;font-weight:800;letter-spacing:-.02em}
+.get p{margin:0;font-size:15px;color:var(--ink2);line-height:1.6}
+.get .n{float:right;font-family:"Inter";font-weight:800;font-size:13px;color:var(--ink3)}
+.bonus{display:flex;align-items:center;gap:12px;margin-top:14px;padding:14px 18px;border-radius:14px;background:var(--navy);color:var(--on-navy);font-size:15px}
+.bonus .ic{color:#ffc857}
+.bonus b{color:#fff}
+@media (max-width:760px){.gets{grid-template-columns:1fr}}
+.spec{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:28px 0 0;padding:0;list-style:none;border:1px solid var(--line);border-radius:16px;background:#fff;overflow:hidden}
+.spec li{display:flex;gap:12px;align-items:flex-start;padding:18px;border-right:1px solid var(--line)}
+.spec li:last-child{border-right:0}
+.spec .ic{color:var(--accent);margin-top:2px;width:20px;height:20px}
+.spec small{display:block;font-size:12.5px;color:var(--ink3);font-weight:600}
+.spec b{display:block;font-size:15.5px;font-weight:700;line-height:1.45}
+@media (max-width:760px){.spec{grid-template-columns:1fr 1fr}.spec li:nth-child(2){border-right:0}.spec li:nth-child(-n+2){border-bottom:1px solid var(--line)}}
 
-  .tbd { display:inline-block; border:1.5px dashed var(--red-line); background:var(--red-soft); color:var(--red); border-radius:7px; padding:0 7px; font-size:.86em; font-weight:700; }
+/* results */
+.res{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.res>div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:24px 20px}
+.res .ic{color:#ff8a91;margin-bottom:14px}
+.res b{display:block;font-size:clamp(30px,4vw,38px);font-weight:800;color:#fff;line-height:1.1;letter-spacing:-.03em}
+.res b small{font-size:.45em;margin-left:3px;font-weight:700}
+.res b .from{font-size:.55em;color:var(--on-navy2);font-weight:700}
+.res span{display:block;margin-top:8px;font-weight:700;font-size:15px}
+.res em{display:block;margin-top:8px;font-style:normal;font-size:13.5px;color:var(--on-navy2);line-height:1.55}
+@media (max-width:860px){.res{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.res{grid-template-columns:1fr}}
 
-  /* bands */
-  .band { background:var(--navy); color:var(--on-navy); border-top:none; }
-  .band + section { border-top:none; }
-  .band .eyebrow { color:var(--red-on-navy); }
-  .band .eyebrow::after { background:rgba(255,255,255,.22); }
-  .band .lede, .band p { color:var(--on-navy-soft); }
-  .band .accent { color:var(--red-on-navy); }
-  .band .footnote { color:var(--on-navy-soft); }
-  .band .btn--ghost { color:#fff; border-color:rgba(255,255,255,.5); }
-  .band .btn--ghost:hover { background:rgba(255,255,255,.1); border-color:#fff; }
+/* process */
+.proc{list-style:none;margin:0;padding:0;position:relative}
+.proc::before{content:"";position:absolute;left:31px;top:20px;bottom:20px;width:2px;background:linear-gradient(var(--blue),var(--accent))}
+.proc>li{position:relative;display:grid;grid-template-columns:64px 1fr;gap:22px;padding-bottom:22px}
+.proc>li:last-child{padding-bottom:0}
+.proc .dot{position:relative;z-index:1;width:64px;height:64px;border-radius:20px;background:#fff;border:2px solid var(--blue);color:var(--blue);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px rgba(47,91,255,.12)}
+.proc>li:nth-child(4) .dot,.proc>li:nth-child(5) .dot{border-color:var(--accent);color:var(--accent);box-shadow:0 6px 16px rgba(226,59,69,.12)}
+.proc .dot .ic{width:28px;height:28px}
+.pcard{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 24px}
+.pcard .when{display:inline-block;font-family:"Inter";font-size:12.5px;font-weight:800;letter-spacing:.06em;color:var(--blue);background:var(--blue-soft);padding:3px 10px;border-radius:999px;margin-bottom:10px}
+.proc>li:nth-child(n+4) .when{color:var(--accent-d);background:var(--accent-soft)}
+.pcard h3{margin:0 0 8px;font-size:21px;font-weight:800;letter-spacing:-.02em}
+.pcard p{margin:0;color:var(--ink2);font-size:15.5px}
+.how{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.how span{display:inline-flex;align-items:center;gap:5px;font-size:13px;font-weight:600;color:var(--ink2);background:var(--soft);border-radius:8px;padding:4px 10px}
+.how .ic{width:14px;height:14px}
+.got{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:14px;padding-top:14px;border-top:1px dashed var(--line);font-size:14.5px}
+.got>b{display:inline-flex;align-items:center;gap:6px;font-weight:800;color:var(--ink)}
+.got>b .ic{width:18px;height:18px;color:var(--accent)}
+.got span{font-weight:700;color:var(--ink);background:#fff7d6;border-radius:6px;padding:2px 8px}
+.missions{margin-top:14px;border:1px solid var(--line);border-radius:12px;background:var(--soft)}
+.missions summary{cursor:pointer;list-style:none;padding:12px 16px;font-weight:700;font-size:14.5px;display:flex;align-items:center;gap:8px}
+.missions summary::-webkit-details-marker{display:none}
+.missions summary::after{content:"+";margin-left:auto;font-size:20px;color:var(--accent);font-weight:500}
+.missions[open] summary::after{content:"−"}
+.missions ol{margin:0;padding:0 16px 14px;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:6px 18px}
+.missions li{font-size:14px;color:var(--ink2);display:flex;gap:8px}
+.missions li b{font-family:"Inter";color:var(--accent);font-weight:800;min-width:20px}
+.missions li em{font-style:normal;color:var(--ink3);font-size:12px;margin-left:auto;font-family:"Inter";font-weight:700}
+@media (max-width:640px){.missions ol{grid-template-columns:1fr}.proc::before{left:23px}.proc>li{grid-template-columns:48px 1fr;gap:14px}.proc .dot{width:48px;height:48px;border-radius:15px}.proc .dot .ic{width:22px;height:22px}.pcard{padding:18px}}
 
-  /* hero */
-  .hero { padding-block:clamp(40px,7vw,68px) clamp(48px,8vw,76px); }
-  .kicker { display:inline-flex; align-items:center; gap:8px; font-size:12.5px; font-weight:700; letter-spacing:.08em; color:var(--red); margin:0 0 18px; }
-  .kicker .dot { width:7px; height:7px; border-radius:50%; background:var(--red); animation:pulse 1.8s ease-in-out infinite; }
-  @keyframes pulse { 50% { opacity:.35; } }
-  .hero h1 { font-family:var(--serif); font-size:clamp(31px,6.4vw,50px); font-weight:900; line-height:1.3; }
-  .hero h1 em { font-style:normal; color:var(--red); }
-  .hero .promise { font-size:clamp(16px,2.5vw,19px); color:var(--ink-soft); margin:20px 0 0; max-width:44ch; line-height:1.6; }
+/* report */
+.report-note{display:inline-flex;align-items:center;gap:8px;margin:-24px 0 32px;padding:8px 14px;border-radius:10px;background:#fff7d6;font-size:14px;font-weight:600;color:#7a5b00}
+.report-note .ic{width:18px;height:18px}
+.pages{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;align-items:start}
+.page{position:relative;background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 10px 30px rgba(17,24,39,.06);overflow:hidden}
+.page::after{content:"예시";position:absolute;top:18px;right:-34px;transform:rotate(35deg);background:var(--ink);color:#fff;font-size:11px;font-weight:800;padding:3px 40px;letter-spacing:.1em}
+.ph{display:flex;align-items:center;gap:10px;margin-bottom:16px}
+.ph .pn{font-family:"Inter";font-weight:800;font-size:13px;color:#fff;background:var(--navy);border-radius:8px;padding:3px 8px}
+.ph b{font-size:16px;font-weight:800}
+.one{font-size:19px;font-weight:800;line-height:1.45;letter-spacing:-.02em;padding:14px 16px;border-radius:12px;background:var(--blue-soft);color:var(--navy);margin:0 0 14px}
+.kv{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.kv li{display:flex;gap:10px;font-size:14.5px;color:var(--ink2)}
+.kv li small{flex:none;width:58px;font-weight:700;color:var(--ink3);font-size:13px;padding-top:1px}
+.kv li b{color:var(--ink);font-weight:700}
+.prof{border:1px solid var(--line);border-radius:14px;padding:16px}
+.prof-top{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.av{width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,#ffd1d4,#c9d6ff);display:flex;align-items:center;justify-content:center;font-weight:800;color:var(--navy);flex:none}
+.prof-top b{display:block;font-size:15.5px}
+.prof-top small{color:var(--ink3);font-size:13px}
+.prof p{margin:0;font-size:14.5px;line-height:1.65}
+.prof .tag{display:inline-block;margin-top:10px;font-size:12px;font-weight:700;color:var(--blue);background:var(--blue-soft);padding:2px 8px;border-radius:6px}
+.clist{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.clist li{display:flex;gap:10px;align-items:baseline;font-size:14.5px}
+.clist .cat{flex:none;font-size:12px;font-weight:800;padding:2px 8px;border-radius:6px;background:var(--soft2);color:var(--navy)}
+.clist .more{color:var(--ink3);font-size:13.5px}
+.post{border:1px solid var(--line);border-radius:14px;padding:16px;font-size:14.5px;line-height:1.65}
+.post .who{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.post .who .av{width:34px;height:34px;font-size:13px}
+.post .who b{font-size:14px}
+.post .who small{color:var(--ink3);font-size:12.5px;margin-left:4px}
+.post p{margin:0 0 10px;white-space:pre-line}
+.post .meta{display:flex;gap:16px;color:var(--ink3);font-size:13px}
+.post .meta span{display:inline-flex;align-items:center;gap:4px}
+.post .meta .ic{width:16px;height:16px}
+.post .formula{display:inline-block;margin-top:10px;font-size:12px;font-weight:700;color:var(--accent-d);background:var(--accent-soft);padding:2px 8px;border-radius:6px}
+@media (max-width:760px){.pages{grid-template-columns:1fr}}
+.ba{margin-top:28px;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#fff}
+.ba-h{display:grid;grid-template-columns:1fr 40px 1fr;background:var(--soft);font-size:13px;font-weight:800;color:var(--ink3);letter-spacing:.04em}
+.ba-h div{padding:12px 18px}
+.ba-r{display:grid;grid-template-columns:1fr 40px 1fr;align-items:center;border-top:1px solid var(--line);font-size:15px}
+.ba-r div{padding:14px 18px}
+.ba-r .bf{color:var(--ink3);text-decoration:line-through;text-decoration-color:rgba(156,163,175,.6)}
+.ba-r .af{font-weight:700}
+.ba-r .ar{color:var(--accent);padding:0;display:flex;justify-content:center}
+.ba-r .ar .ic{width:20px;height:20px}
+@media (max-width:560px){.ba-h{display:none}.ba-r{grid-template-columns:1fr}.ba-r .ar{transform:rotate(90deg);padding:2px 0}.ba-r div{padding:6px 18px}.ba-r .bf{padding-top:14px}.ba-r .af{padding-bottom:14px}}
 
-  .board { margin-top:32px; border:1px solid var(--line); border-radius:16px; background:var(--raised); padding:20px clamp(16px,3.5vw,24px) 18px; }
-  .board-head { display:flex; justify-content:space-between; align-items:baseline; gap:12px; flex-wrap:wrap; }
-  .board-head b { font-size:14px; font-weight:800; }
-  .board-head span { font-size:12.5px; color:var(--ink-faint); }
-  .cal { display:grid; grid-template-columns:repeat(10,1fr); gap:5px; margin-top:14px; }
-  .cal i { aspect-ratio:1; max-width:100%; border-radius:6px; background:var(--navy-soft); border:1px solid var(--line); display:flex; align-items:center; justify-content:center; font-style:normal; font-family:var(--num); font-size:11px; color:var(--ink-faint); }
-  .cal i.on { background:var(--navy); border-color:var(--navy); color:var(--on-navy); }
-  @media (max-width:420px){ .cal { gap:4px; } .cal i { font-size:9.5px; border-radius:4px; } }
-  .legend { display:flex; flex-wrap:wrap; gap:6px 14px; margin-top:12px; font-size:12px; color:var(--ink-soft); }
-  .legend span::before { content:""; display:inline-block; width:9px; height:9px; border-radius:3px; background:var(--navy); margin-right:6px; vertical-align:0; }
-  .seats { display:flex; align-items:center; gap:14px; flex-wrap:wrap; margin-top:16px; padding-top:16px; border-top:1px solid var(--line-soft); }
-  .seat-row { display:flex; gap:6px; }
-  .seat-row i { width:26px; height:30px; border-radius:7px 7px 4px 4px; border:1.5px solid var(--red); background:var(--red-soft); }
-  .seats p { margin:0; font-size:13.5px; color:var(--ink-soft); }
-  .seats p b { color:var(--ink); }
+/* fit */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.two>div{border-radius:18px;padding:26px}
+.two .yes{background:var(--blue-soft)}
+.two .no{background:var(--soft)}
+.two h3{display:flex;align-items:center;gap:8px;margin:0 0 14px;font-size:17px;font-weight:800}
+.two .yes h3{color:var(--blue)}
+.two .no h3{color:var(--ink2)}
+.two ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.two li{display:flex;gap:10px;font-size:15.5px}
+.two li .ic{width:20px;height:20px;margin-top:3px}
+.two .yes li .ic{color:var(--blue)}
+.two .no li .ic{color:var(--ink3)}
+@media (max-width:760px){.two{grid-template-columns:1fr}}
 
-  .spec { list-style:none; margin:24px 0 0; padding:0; display:grid; grid-template-columns:repeat(2,1fr); gap:14px 24px; }
-  @media (max-width:560px){ .spec { grid-template-columns:1fr; } }
-  .spec li { font-size:14.5px; line-height:1.45; }
-  .spec .k { display:block; font-size:11.5px; font-weight:700; letter-spacing:.1em; color:var(--ink-faint); margin-bottom:3px; }
+/* coach */
+.coach{display:grid;grid-template-columns:150px 1fr;gap:28px;align-items:start}
+.coach img{width:150px;height:188px;object-fit:cover;border-radius:16px}
+.coach .name{margin:0;font-size:26px;font-weight:800}
+.coach .role{margin:2px 0 12px;color:var(--accent);font-weight:700}
+.coach ul{margin:0;padding-left:18px;color:var(--ink2);font-size:15px}
+@media (max-width:560px){.coach{grid-template-columns:1fr}}
+.chips{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:28px}
+.chip{background:var(--soft);border-radius:14px;padding:18px}
+.chip b{display:block;font-size:24px;font-weight:800;letter-spacing:-.02em}
+.chip b small{font-size:.55em}
+.chip span{font-size:13.5px;color:var(--ink2);line-height:1.5;display:block;margin-top:4px}
+@media (max-width:760px){.chips{grid-template-columns:1fr 1fr}}
+.press{margin-top:28px}
+.press-label{font-size:13px;font-weight:700;color:var(--ink3);margin:0 0 10px}
+.press-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.press-card{display:block;border:1px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none;background:#fff}
+.press-card img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top}
+.press-card span{display:block;padding:12px 14px;font-weight:700;font-size:14.5px}
+.press-card small{display:block;font-weight:500;color:var(--ink3);font-size:12.5px}
+.quote{margin:28px 0 0;padding:18px 22px;border-left:3px solid var(--accent);background:var(--soft);border-radius:0 12px 12px 0;font-weight:700;font-size:17px}
 
-  /* stuck */
-  .stuck { list-style:none; margin:26px 0 0; padding:0; display:grid; gap:12px; }
-  .stuck li { display:grid; grid-template-columns:auto 1fr; gap:14px; align-items:start; padding:16px 18px; border:1px solid var(--line); border-radius:12px; background:var(--raised); }
-  .stuck .q { font-family:var(--serif); font-weight:700; font-size:16px; line-height:1.5; }
-  .stuck .q small { display:block; font-family:var(--sans); font-weight:400; font-size:13.5px; color:var(--ink-soft); margin-top:4px; }
-  .stuck .ic { font-family:var(--num); font-size:22px; color:var(--red); line-height:1.1; font-weight:700; }
-  .turn { margin-top:28px; padding:20px 22px; border-radius:12px; background:var(--navy-soft); border:1px solid var(--line); }
-  .turn p { margin:0; font-family:var(--serif); font-weight:700; font-size:clamp(17px,2.8vw,20px); line-height:1.55; max-width:none; }
+/* reviews */
+.kakao{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:16px;align-items:start}
+.kakao figure{margin:0;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff}
+.kakao img{width:100%}
+.kakao figcaption{padding:10px 14px;font-size:13.5px;font-weight:600;color:var(--ink2)}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.review{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}
+.review p{margin:0 0 12px;font-size:15px;color:var(--ink2)}
+.review .by{font-size:13.5px;font-weight:700}
+@media (max-width:760px){.kakao,.reviews{grid-template-columns:1fr}}
 
-  /* includes */
-  .incl { display:grid; grid-template-columns:1fr 1fr; gap:1px; margin-top:26px; background:var(--navy-line); border:1px solid var(--navy-line); border-radius:14px; overflow:hidden; }
-  @media (max-width:600px){ .incl { grid-template-columns:1fr; } }
-  .inc { background:var(--navy); padding:22px; min-width:0; }
-  .inc .tag { display:inline-block; font-size:11px; font-weight:700; letter-spacing:.06em; color:var(--navy); background:var(--red-on-navy); padding:3px 9px; border-radius:20px; }
-  .inc h3 { font-size:17px; font-weight:800; margin:12px 0 0; color:var(--on-navy); }
-  .inc p { font-size:13.5px; margin:8px 0 0; line-height:1.6; }
-  .unlimited { margin-top:22px; text-align:center; font-family:var(--serif); font-weight:900; font-size:clamp(20px,3.6vw,26px); color:var(--on-navy); }
-  .unlimited span { color:var(--red-on-navy); }
+/* price */
+.price-wrap{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:stretch}
+.price{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:30px;text-align:center;display:flex;flex-direction:column;justify-content:center}
+.price .pl{font-weight:700;color:var(--on-navy2)}
+.price .pv{font-size:clamp(44px,7vw,60px);font-weight:800;color:#fff;line-height:1.1;margin:8px 0}
+.price .pv small{font-size:.4em}
+.price .daily{display:inline-block;margin:6px auto 0;padding:6px 14px;border-radius:999px;background:var(--accent);color:#fff;font-weight:700;font-size:14px}
+.incl{list-style:none;margin:0;padding:8px 24px;background:#fff;color:var(--ink);border-radius:20px}
+.incl li{display:flex;align-items:center;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px;font-weight:600}
+.incl li:last-child{border-bottom:0}
+.incl .ib{width:36px;height:36px;border-radius:10px;background:var(--blue-soft);color:var(--blue);display:flex;align-items:center;justify-content:center;flex:none}
+.incl .ib .ic{width:18px;height:18px}
+.incl .ok{margin-left:auto;color:var(--accent);font-weight:800;font-size:13px;white-space:nowrap}
+@media (max-width:760px){.price-wrap{grid-template-columns:1fr}}
+.band .cta-row{justify-content:center}
 
-  /* flow */
-  .flow { list-style:none; margin:26px 0 0; padding:0; position:relative; display:grid; gap:0; }
-  .flow li { display:grid; grid-template-columns:72px 1fr; gap:18px; padding:18px 0; border-bottom:1px solid var(--line-soft); }
-  .flow li:last-child { border-bottom:none; }
-  .flow .wk { font-family:var(--num); font-weight:700; color:var(--red); font-size:13px; line-height:1.3; }
-  .flow .wk b { display:block; font-size:24px; color:var(--ink); }
-  .flow h3 { font-size:16.5px; font-weight:800; }
-  .flow p { font-size:14px; color:var(--ink-soft); margin:6px 0 0; }
-  @media (max-width:440px){ .flow li { grid-template-columns:56px 1fr; gap:12px; } }
-  .flow .when { display:inline-block; margin-left:6px; font-size:11.5px; font-weight:700; color:var(--red); background:var(--red-soft); border:1px solid var(--red-line); padding:1px 8px; border-radius:20px; vertical-align:2px; white-space:nowrap; }
-  .weeks { display:grid; grid-template-columns:repeat(4,1fr); gap:8px; margin-top:22px; }
-  @media (max-width:600px){ .weeks { grid-template-columns:1fr 1fr; } }
-  .weeks div { padding:12px 14px; border:1px solid var(--line); border-radius:10px; background:var(--raised); font-size:13.5px; font-weight:700; line-height:1.45; min-width:0; }
-  .weeks small { display:block; font-family:var(--num); font-size:11.5px; color:var(--ink-faint); letter-spacing:.08em; margin-bottom:2px; }
+/* apply */
+.steps{list-style:none;margin:0 0 28px;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.steps li{background:var(--soft);border-radius:16px;padding:20px;position:relative}
+.steps .ic{color:var(--accent);margin-bottom:10px}
+.steps b{display:block;font-size:16px;font-weight:800;margin-bottom:2px}
+.steps span{font-size:14px;color:var(--ink2)}
+.steps em{position:absolute;top:16px;right:18px;font-style:normal;font-family:"Inter";font-weight:800;color:var(--ink3);font-size:13px}
+@media (max-width:760px){.steps{grid-template-columns:1fr 1fr}}
+.info{border:1px solid var(--line);border-radius:16px;padding:8px 22px}
+.info dl{margin:0;display:grid;grid-template-columns:96px 1fr}
+.info dt,.info dd{padding:12px 0;border-bottom:1px solid var(--line);margin:0;font-size:15px}
+.info dt{font-weight:700;color:var(--ink3)}
+.info dl>*:nth-last-child(-n+2){border-bottom:0}
+.copy{margin-left:8px;font:inherit;font-size:12.5px;font-weight:700;padding:3px 10px;border-radius:8px;border:1px solid var(--line);background:#fff;cursor:pointer}
 
-  /* after 30 days */
-  .keeps { list-style:none; margin:26px 0 0; padding:0; display:grid; grid-template-columns:1fr 1fr; gap:12px; counter-reset:k; }
-  @media (max-width:560px){ .keeps { grid-template-columns:1fr; } }
-  .keeps li { counter-increment:k; padding:18px 20px; border:1px solid var(--line); border-radius:12px; background:var(--raised); min-width:0; }
-  .keeps li::before { content:"0" counter(k); display:block; font-family:var(--num); font-weight:700; font-size:14px; color:var(--red); letter-spacing:.06em; margin-bottom:6px; }
-  .keeps h3 { font-family:var(--serif); font-size:17px; font-weight:700; }
-  .keeps p { font-size:14px; color:var(--ink-soft); margin:6px 0 0; line-height:1.6; }
+/* faq */
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;padding:20px 40px 20px 0;font-weight:700;font-size:16.5px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;top:16px;font-size:24px;font-weight:500;color:var(--accent)}
+.faq details[open] summary::after{content:"−"}
+.faq .a p{margin:0 0 20px;color:var(--ink2);font-size:15.5px}
+.faq .new{display:inline-block;margin-left:6px;font-size:11px;font-weight:800;color:var(--blue);background:var(--blue-soft);padding:1px 6px;border-radius:5px;vertical-align:2px}
 
-  /* coach */
-  .coach { display:grid; grid-template-columns:150px 1fr; gap:26px; margin-top:26px; align-items:start; }
-  @media (max-width:560px){ .coach { grid-template-columns:1fr; } }
-  .coach img { width:150px; max-width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:12px; display:block; }
-  .coach .name { font-size:22px; font-weight:900; margin:0; }
-  .coach .role { font-size:13.5px; color:var(--red); font-weight:700; margin:3px 0 0; }
-  .coach ul { list-style:none; margin:14px 0 0; padding:0; display:grid; gap:6px; }
-  .coach ul li { font-size:13.5px; color:var(--ink-soft); padding-left:15px; position:relative; line-height:1.5; }
-  .coach ul li::before { content:"—"; position:absolute; left:0; color:var(--ink-faint); }
-  .quote { margin-top:26px; font-family:var(--serif); font-weight:700; font-size:clamp(17px,2.8vw,20px); line-height:1.6; padding-left:18px; border-left:3px solid var(--red); max-width:none; }
-  .chips { display:grid; grid-template-columns:repeat(2,1fr); gap:12px; margin-top:24px; }
-  @media (max-width:460px){ .chips { grid-template-columns:1fr; } }
-  .chip { border:1px solid var(--line); border-radius:11px; padding:14px 15px; background:var(--raised); }
-  .chip b { display:block; font-family:var(--num); font-size:22px; font-weight:700; margin-bottom:3px; }
-  .chip b small { font-family:var(--sans); font-size:.55em; }
-  .chip span { font-size:12.5px; color:var(--ink-soft); line-height:1.45; display:block; }
+/* closing */
+.closing{text-align:center}
+.closing .pull{margin:0 auto 12px;font-size:clamp(24px,3.8vw,34px);font-weight:800;line-height:1.4;max-width:22ch;letter-spacing:-.03em}
+.closing .sub{margin:0;color:var(--on-navy2)}
+footer{padding:36px 0 110px;font-size:13px;color:var(--ink3);line-height:1.8}
 
-  /* press */
-  .press { margin-top:30px; }
-  .press-label { margin:0 0 12px; font-size:12px; font-weight:800; letter-spacing:.08em; color:var(--red); }
-  .press-grid { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
-  @media (max-width:560px){ .press-grid { grid-template-columns:1fr; } }
-  .press-card { display:block; text-decoration:none; min-width:0; }
-  .press-card img { display:block; width:100%; border-radius:10px; border:1px solid var(--line); background:#fff; }
-  .press-card span { display:block; margin-top:8px; font-size:13px; font-weight:700; color:var(--ink); line-height:1.45; }
-  .press-card small { display:block; font-size:12px; font-weight:500; color:var(--ink-faint); }
-  .press-card:hover img { border-color:var(--red); }
-  .press-card:hover span { color:var(--red); }
-  .press-card:focus-visible { outline:2px solid var(--red); outline-offset:3px; border-radius:10px; }
-
-  /* reviews */
-  .reviews { display:grid; gap:18px; margin-top:26px; }
-  .review { border-left:2px solid var(--navy); padding:2px 0 2px 18px; }
-  .review p { margin:0; font-size:14.5px; line-height:1.75; }
-  .review .by { display:block; margin-top:9px; font-size:12.5px; color:var(--ink-faint); font-weight:600; }
-
-  /* price */
-  .price { margin-top:26px; border:1px solid var(--navy-line); border-radius:16px; padding:clamp(22px,4vw,30px); text-align:center; background:rgba(255,255,255,.04); }
-  .price .pl { font-size:12px; font-weight:700; letter-spacing:.1em; color:var(--red-on-navy); }
-  .price .pv { font-family:var(--num); font-size:clamp(40px,9vw,60px); font-weight:700; color:#fff; line-height:1.1; margin:10px 0 4px; }
-  .price .pv small { font-family:var(--sans); font-size:.4em; font-weight:700; }
-  .price .pd { font-size:14px; color:var(--on-navy-soft); margin:0 auto; }
-  .daily { display:inline-flex; align-items:baseline; gap:6px; margin-top:16px; padding:8px 16px; border-radius:30px; background:var(--red-on-navy); color:#15264c; font-weight:800; font-size:15px; }
-  .daily .fig { font-size:19px; }
-  .compare { list-style:none; margin:20px 0 0; padding:0; border:1px solid var(--navy-line); border-radius:12px; overflow:hidden; }
-  .compare li { display:flex; justify-content:space-between; gap:16px; padding:13px 18px; font-size:14px; border-bottom:1px solid var(--navy-line); }
-  .compare li:last-child { border-bottom:none; background:rgba(255,255,255,.05); font-weight:700; }
-  .compare li span:last-child { flex:0 0 auto; color:var(--on-navy-soft); }
-  .compare li:last-child span:last-child { color:var(--red-on-navy); }
-  .compare li span:first-child { min-width:0; }
-  .compare li span.ok { color:var(--red-on-navy); font-weight:700; }
-  .compare .was { text-decoration:line-through; color:var(--on-navy-soft); font-size:12.5px; margin-left:6px; white-space:nowrap; }
-
-  /* missions */
-  .missions { list-style:none; margin:26px 0 0; padding:0; display:grid; grid-template-columns:1fr 1fr; gap:10px; }
-  @media (max-width:560px){ .missions { grid-template-columns:1fr; } }
-  .missions li { display:grid; grid-template-columns:auto 1fr; gap:12px; align-items:start; padding:14px 16px; border:1px solid var(--line); border-radius:12px; background:var(--raised); min-width:0; }
-  .missions .no { font-family:var(--num); font-weight:700; font-size:18px; color:var(--red); line-height:1.3; }
-  .missions b { display:block; font-size:15px; line-height:1.4; }
-  .missions .d { display:block; font-size:13px; color:var(--ink-soft); margin-top:3px; line-height:1.5; }
-  .missions .wk { display:inline-block; font-family:var(--num); font-size:11px; font-weight:700; color:var(--ink-faint); letter-spacing:.08em; margin-top:6px; }
-  .refund-note { margin-top:22px; padding:18px 20px; border-radius:12px; background:var(--red-soft); border:1px solid var(--red-line); }
-  .refund-note p { margin:0; font-size:14.5px; max-width:none; }
-  .refund-note b { color:var(--red); }
-
-  /* fit */
-  .two { display:grid; grid-template-columns:1fr 1fr; gap:28px; margin-top:24px; }
-  @media (max-width:640px){ .two { grid-template-columns:1fr; gap:24px; } }
-  .col-label { font-size:12px; font-weight:800; letter-spacing:.08em; margin:0 0 12px; }
-  .col-label.good { color:var(--navy); }
-  .col-label.bad { color:var(--red); }
-  .marks { list-style:none; margin:0; padding:0; display:grid; gap:10px; }
-  .marks li { padding-left:28px; position:relative; font-size:15px; line-height:1.5; }
-  .marks li::before { position:absolute; left:0; top:2px; width:18px; height:18px; border-radius:5px; display:flex; align-items:center; justify-content:center; font-size:11px; font-weight:900; }
-  .marks.yes li::before { content:"✓"; background:var(--navy); color:#fff; }
-  .marks.no li { color:var(--ink-soft); }
-  .marks.no li::before { content:"✕"; background:var(--red-soft); color:var(--red); border:1px solid var(--red-line); font-size:10px; }
-  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .col-label.good { color:#bcd0ff; } :root:not([data-theme="light"]) .marks.yes li::before { background:#2c3d68; } }
-  :root[data-theme="dark"] .col-label.good { color:#bcd0ff; }
-  :root[data-theme="dark"] .marks.yes li::before { background:#2c3d68; }
-
-  /* apply */
-  .steps { list-style:none; margin:24px 0 0; padding:0; display:grid; grid-template-columns:repeat(4,1fr); gap:10px; counter-reset:s; }
-  @media (max-width:600px){ .steps { grid-template-columns:1fr 1fr; } }
-  .steps li { counter-increment:s; border:1px solid var(--line); border-radius:12px; padding:14px; background:var(--raised); font-size:13.5px; line-height:1.5; min-width:0; }
-  .steps li::before { content:counter(s); display:block; font-family:var(--num); font-weight:700; font-size:20px; color:var(--red); margin-bottom:4px; }
-  .steps li b { display:block; font-size:14.5px; }
-  .info { border:1px solid var(--line); border-radius:14px; overflow:hidden; margin-top:22px; background:var(--raised); }
-  .info dl { margin:0; display:grid; grid-template-columns:110px 1fr; }
-  .info dt, .info dd { margin:0; padding:13px 18px; border-bottom:1px solid var(--line-soft); font-size:14px; min-width:0; }
-  .info dt { color:var(--ink-faint); font-weight:700; font-size:12.5px; }
-  .info dl > *:nth-last-child(-n+2) { border-bottom:none; }
-  .copy { margin-left:8px; font:inherit; font-size:12px; font-weight:700; color:var(--ink-soft); background:var(--line-soft); border:1px solid var(--line); border-radius:6px; padding:2px 8px; cursor:pointer; }
-  .copy:hover { color:var(--ink); }
-  .copy:focus-visible { outline:2px solid var(--red); outline-offset:2px; }
-
-  /* faq */
-  .faq { margin-top:22px; border-top:1px solid var(--line); }
-  .faq details { border-bottom:1px solid var(--line); }
-  .faq summary { cursor:pointer; list-style:none; padding:16px 34px 16px 0; position:relative; font-size:15px; font-weight:700; }
-  .faq summary::-webkit-details-marker { display:none; }
-  .faq summary::after { content:"+"; position:absolute; right:4px; top:13px; font-size:20px; font-weight:400; color:var(--red); font-family:var(--num); }
-  .faq details[open] summary::after { content:"–"; }
-  .faq summary:focus-visible { outline:2px solid var(--red); outline-offset:2px; border-radius:4px; }
-  .faq .a { padding:0 0 18px; font-size:14px; color:var(--ink-soft); line-height:1.75; }
-  .faq .a p { margin:0; }
-
-  /* closing */
-  .closing { text-align:center; }
-  .closing .pull { font-family:var(--serif); font-weight:700; font-size:clamp(21px,3.8vw,29px); line-height:1.55; color:var(--on-navy); max-width:22ch; margin:0 auto; text-wrap:balance; }
-  .closing .sub { margin:18px auto 0; max-width:40ch; font-size:14.5px; }
-  .closing .cta-row { justify-content:center; }
-
-  footer { padding-block:36px 96px; border-top:1px solid var(--line); }
-  footer .wrap { font-size:12.5px; color:var(--ink-faint); line-height:1.75; }
-  footer b { color:var(--ink-soft); }
-
-  /* results */
-  .res { display:grid; grid-template-columns:repeat(2,1fr); gap:1px; margin-top:26px; background:var(--navy-line); border:1px solid var(--navy-line); border-radius:14px; overflow:hidden; }
-  @media (max-width:560px){ .res { grid-template-columns:1fr; } }
-  .res div { background:var(--navy); padding:20px 22px; min-width:0; }
-  .res b { display:block; font-family:var(--num); font-size:clamp(30px,6vw,40px); font-weight:700; color:#fff; line-height:1.1; white-space:nowrap; }
-  .res b small { font-family:var(--sans); font-size:.42em; margin-left:3px; }
-  .res b .from { display:inline; margin:0; font-size:.55em; color:var(--on-navy-soft); font-weight:400; }
-  .res span { display:block; margin-top:8px; font-size:14px; color:var(--on-navy); font-weight:700; line-height:1.45; }
-  .res em { display:block; margin-top:3px; font-style:normal; font-size:12.5px; color:var(--on-navy-soft); line-height:1.5; }
-  .meet { margin-top:18px; padding:18px 20px; border-radius:12px; border:1px solid var(--navy-line); background:rgba(255,255,255,.04); }
-  .meet p { margin:0; color:var(--on-navy); font-family:var(--serif); font-weight:700; font-size:clamp(16px,2.6vw,18px); line-height:1.6; max-width:none; }
-  .meet small { display:block; margin-top:6px; font-family:var(--sans); font-weight:400; font-size:13px; color:var(--on-navy-soft); }
-  .kakao { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:26px; align-items:start; }
-  @media (max-width:560px){ .kakao { grid-template-columns:1fr; } }
-  .kakao figure { margin:0; min-width:0; }
-  .kakao img { display:block; width:100%; border-radius:12px; border:1px solid var(--line); }
-  .kakao figcaption { margin-top:8px; font-size:12.5px; color:var(--ink-faint); }
-  .inc.wide { grid-column:1 / -1; background:#1d3263; }
-  .inc.wide .tag { background:#fff; }
-
-  /* sticky bar */
-  .stickybar {
-    position:fixed; left:0; right:0; bottom:0; z-index:60;
-    display:flex; align-items:center; justify-content:space-between; gap:14px;
-    padding-top:11px; padding-bottom:calc(11px + env(safe-area-inset-bottom,0px));
-    padding-left:max(16px, env(safe-area-inset-left,0px)); padding-right:max(16px, env(safe-area-inset-right,0px));
-    background:color-mix(in srgb, var(--raised) 94%, transparent); backdrop-filter:blur(12px);
-    border-top:1px solid var(--line);
-    transform:translateY(110%); transition:transform .28s ease;
-  }
-  .stickybar.show { transform:translateY(0); }
-  .stickybar .t { font-size:13.5px; font-weight:800; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
-  .stickybar .t span { display:block; font-size:12px; font-weight:500; color:var(--ink-faint); }
-  .stickybar .btn { padding:10px 18px; font-size:14px; flex-shrink:0; }
+/* sticky */
+.stickybar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;align-items:center;gap:12px;padding:12px 18px calc(12px + env(safe-area-inset-bottom,0px));background:rgba(20,37,74,.97);color:#fff;transform:translateY(110%);transition:transform .25s}
+.stickybar.show{transform:none}
+.stickybar .t{font-weight:700;font-size:14.5px;line-height:1.4}
+.stickybar .t span{display:block;font-weight:500;font-size:12.5px;color:var(--on-navy2)}
+.stickybar .btn{margin-left:auto;min-height:44px;padding:0 20px;font-size:15px}
 </style>
 </head>
 <body>
-<header class="topbar" id="top">
-  <a class="brand" href="#top">스레드 30일 밀착 무제한 코칭</a>
-  <nav>
-    <a href="#includes">코칭 내용</a>
-    <a href="#after">30일 후</a>
-    <a href="#coach">코치</a>
-    <a href="#reviews">후기</a>
-    <a href="#price">가격</a>
-    <a href="#results">1기 결과</a>
-    <a href="#flow">진행 방식</a>
-    <a href="#faq">FAQ</a>
-  </nav>
-  <a class="mini-cta" href="#apply">신청하기</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4.5"/><path d="M20 21a8 8 0 0 0-16 0"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></symbol>
+  <symbol id="i-msg" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></symbol>
+  <symbol id="i-trend" viewBox="0 0 24 24"><path d="M22 7 13.5 15.5l-5-5L2 17"/><path d="M16 7h6v6"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.9 5.6L19.5 10l-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.4z"/><path d="M19 17v4M17 19h4"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+  <symbol id="i-won" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-video" viewBox="0 0 24 24"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="m22 8-6 4 6 4V8z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M18 17V9M13 17V5M8 17v-3"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
+  <symbol id="i-coffee" viewBox="0 0 24 24"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><path d="M6 2v2M10 2v2M14 2v2"/></symbol>
+  <symbol id="i-form" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></symbol>
+  <symbol id="i-flag" viewBox="0 0 24 24"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><path d="M4 22v-7"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></symbol>
+</svg>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#top">스레드 30일 밀착 무제한 코칭</a>
+    <nav>
+      <a href="#process">진행 과정</a>
+      <a href="#report">받는 보고서</a>
+      <a href="#results">1기 결과</a>
+      <a href="#coach">코치</a>
+      <a href="#price">가격</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="mini-cta" href="#apply">신청하기</a>
+  </div>
 </header>
 
-<main>
+<main id="top">
 
   <!-- HERO -->
   <section class="hero">
     <div class="wrap">
-      <p class="kicker"><span class="dot" aria-hidden="true"></span>2기 모집 중 · 12월 14일(월) 시작 · 12월 11일(금) 마감</p>
-      <h1>스레드 첫 한 달!<br>저를 <em>마음껏 괴롭히세요</em></h1>
-      <p class="promise">강의 몇 번 듣고 혼자 해보라고 하면, 막상 무슨 글을 써야 할지 막막합니다. 30일 동안 계정 분석부터 글 첨삭까지 옆에 붙어서 함께 키웁니다.</p>
+      <p class="kicker"><i></i>2기 모집 중 · 12월 14일(월) 시작 · 12월 11일(금) 마감</p>
+      <h1>스레드 계정,<br>한 달 동안 <em>같이 만듭니다</em></h1>
+      <p class="promise">계정 방향을 잡고, 쓸 글을 같이 정하고, <b>30일 동안 쓰는 글마다 1:1로 봐드립니다.</b> 첫 한 달은 저를 마음껏 괴롭히세요.</p>
 
-      <div class="board" aria-label="30일 코칭 기간과 모집 인원">
-        <div class="board-head"><b>30일, 매일 물어보셔도 됩니다</b><span>질문 · 첨삭 · 피드백 횟수 제한 없음</span></div>
-        <div class="cal" id="cal" aria-hidden="true"></div>
-        <div class="legend"><span>코칭 진행일 30일 전부</span></div>
-        <div class="seats">
-          <div class="seat-row" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-          <p><b>2기 정원 5명</b> · 한 명 한 명 밀착하려고 더 받지 않습니다</p>
-        </div>
+      <p class="gets-label">30일 동안 받는 것</p>
+      <div class="gets">
+        <div class="get"><span class="n">01</span><div class="ib"><svg class="ic"><use href="#i-user"/></svg></div><h3>내 계정 설계</h3><p>한 줄 콘셉트, 닉네임, 프로필 소개글, 고정글까지 시안으로 드립니다.</p></div>
+        <div class="get"><span class="n">02</span><div class="ib"><svg class="ic"><use href="#i-file"/></svg></div><h3>맞춤 콘텐츠 보고서</h3><p>내 일과 경험에서 뽑은 글감 리스트, 바로 올릴 수 있는 샘플 글을 드립니다.</p></div>
+        <div class="get"><span class="n">03</span><div class="ib"><svg class="ic"><use href="#i-msg"/></svg></div><h3>30일 1:1 피드백</h3><p>나만의 1:1 톡방에서 첨삭, 반응 분석, 질문까지 횟수 제한 없이.</p></div>
       </div>
+      <div class="bonus"><svg class="ic"><use href="#i-gift"/></svg><span><b>+ 터진 글 생성기</b> · 코칭이 끝나도 혼자 계속 쓸 수 있게 드립니다</span></div>
 
       <ul class="spec">
-        <li><span class="k">기간</span><b>30일</b> · 12월 14일(월) ~ 1월 12일(화)</li>
-        <li><span class="k">방식</span><b>1:1 컨설팅</b>(오프라인 · 줌) + 30일 무제한 코칭(카톡 · 전화 · 줌)</li>
-        <li><span class="k">모집</span><b>2기 5명</b> · 12월 11일(금) 마감</li>
-        <li><span class="k">가격</span><b class="fig">300,000원</b> · 30일 코칭 + 터진 글 생성기</li>
+        <li><svg class="ic"><use href="#i-cal"/></svg><div><small>기간</small><b>30일 · 12/14 ~ 1/12</b></div></li>
+        <li><svg class="ic"><use href="#i-msg"/></svg><div><small>방식</small><b>1:1 컨설팅 + 1:1 톡방 · 전화 · 줌</b></div></li>
+        <li><svg class="ic"><use href="#i-users"/></svg><div><small>정원</small><b>2기 5명 · 12/11 마감</b></div></li>
+        <li><svg class="ic"><use href="#i-won"/></svg><div><small>가격</small><b class="num">300,000원</b></div></li>
       </ul>
+
+      <div class="cta-row">
+        <a class="btn" href="#process">어떻게 진행되는지 보기</a>
+        <a class="btn btn--ghost" href="#apply">바로 신청하기</a>
+      </div>
     </div>
   </section>
 
@@ -385,60 +367,185 @@
       <h2>한 달 뒤,<br>숫자가 이렇게 바뀌었습니다</h2>
       <p class="lede">11월 한 달 동안 함께한 1기의 실제 기록입니다. 이름은 밝히지 않고 숫자만 옮겼습니다.</p>
       <div class="res">
-        <div><b class="fig">7.3<small>만 회</small></b><span>글 하나의 조회수</span><em>시작 2주 만에 쓴 정보 글 · 좋아요 384 · 리포스트 89</em></div>
-        <div><b class="fig">213<small>개</small></b><span>글 하나에 달린 댓글</span><em>반말도 어색하던 변리사 · 팔로워 657 → 976명</em></div>
-        <div><b class="fig"><span class="from">23 →</span> 362<small>명</small></b><span>팔로워, 한 달 만에</span><em>스레드를 처음 시작한 직장인 · 30일 하루도 빠짐없이 글 114개</em></div>
-        <div><b class="fig">커피챗</b><span>스레드 글이 실제 만남으로</span><em>"AI 잘 쓰는 분과 커피챗하고 싶어요" 글이 11일 뒤 만남으로 · 세무사님과 점심 커피챗까지</em></div>
+        <div><svg class="ic"><use href="#i-eye"/></svg><b class="num">7.3<small>만 회</small></b><span>글 하나의 조회수</span><em>시작 2주 만에 쓴 정보 글 · 좋아요 384 · 리포스트 89</em></div>
+        <div><svg class="ic"><use href="#i-msg"/></svg><b class="num">213<small>개</small></b><span>글 하나에 달린 댓글</span><em>반말도 어색하던 변리사 · 팔로워 657 → 976명</em></div>
+        <div><svg class="ic"><use href="#i-trend"/></svg><b class="num"><span class="from">23 →</span> 362<small>명</small></b><span>팔로워, 한 달 만에</span><em>스레드를 처음 시작한 직장인 · 30일 동안 글 114개</em></div>
+        <div><svg class="ic"><use href="#i-coffee"/></svg><b>커피챗</b><span>스레드 글이 실제 만남으로</span><em>"AI 잘 쓰는 분과 커피챗하고 싶어요" 글이 11일 뒤 만남으로</em></div>
       </div>
-      <p class="footnote">2026년 12월 2일 스레드 계정에서 확인한 숫자입니다.</p>
+      <p class="foot">2026년 12월 2일 스레드 계정에서 확인한 숫자입니다.</p>
     </div>
   </section>
 
-  <!-- STUCK -->
-  <section id="stuck">
+  <!-- PROCESS -->
+  <section id="process">
     <div class="wrap">
-      <p class="eyebrow">혼자 하면 막히는 곳</p>
-      <h2>스레드, 처음엔<br>생각보다 쉽지 않습니다</h2>
-      <p class="lede"><strong>스레드의 생태계는 다른 채널과 다릅니다!</strong> 다른 SNS에서 하던 방식대로 하면, 막히는 지점이 거의 같습니다.</p>
-      <ul class="stuck">
-        <li><span class="ic">?</span><div class="q">무슨 글을 써야 할지 모르겠어요<small>강의는 들었는데 막상 빈 화면 앞에 서면 첫 줄이 안 나옵니다.</small></div></li>
-        <li><span class="ic">?</span><div class="q">올렸는데 반응이 없어요<small>조회수도 댓글도 그대로인데, 무엇이 문제인지 알 수가 없습니다.</small></div></li>
-        <li><span class="ic">?</span><div class="q">내 계정이 어떤 방향인지 모르겠어요<small>이것저것 올리다 보니 계정에 색깔이 없습니다.</small></div></li>
-        <li><span class="ic">?</span><div class="q">물어볼 사람이 없어요<small>혼자 고민하다 며칠 쉬고, 그러다 계정을 놓게 됩니다.</small></div></li>
-      </ul>
-      <div class="turn"><p>저도 팔로워 1만 명을 만들면서 이 시행착오를 전부 겪었습니다. 그래서 첫 달만큼은 혼자 두지 않기로 했습니다.</p></div>
-    </div>
-  </section>
-
-  <!-- INCLUDES -->
-  <section id="includes" class="band">
-    <div class="wrap">
-      <p class="eyebrow">코칭 내용</p>
-      <h2>30일 동안<br>이 네 가지를 전부 함께합니다</h2>
-      <p class="lede">글을 쓰다 막히면 물어보고, 반응이 안 나오면 같이 고민하고, 스레드에 맞게 첨삭까지 해드립니다.</p>
-      <div class="incl">
-        <div class="inc"><span class="tag">1:1 컨설팅</span><h3>계정 분석 및 성장 전략</h3><p>지금 계정의 강점과 빈 곳을 짚고, 내 상황에 맞는 성장 방향을 1:1로 잡습니다.</p></div>
-        <div class="inc"><span class="tag">기획</span><h3>콘텐츠 기획 및 브랜딩 방향</h3><p>무엇을 쓰는 사람으로 기억될지 정하고, 내 경험에서 꺼낼 글감을 함께 찾습니다.</p></div>
-        <div class="inc"><span class="tag">첨삭</span><h3>글쓰기 첨삭 및 피드백</h3><p>쓰신 글을 스레드 문법에 맞게 고칩니다. 첫 줄, 길이, 말투, 마무리까지 봅니다.</p></div>
-        <div class="inc"><span class="tag">분석</span><h3>조회수 · 댓글 분석 및 개선</h3><p>어떤 글이 왜 터지고 왜 묻혔는지 숫자로 보고, 다음 글에 바로 반영합니다.</p></div>
-      </div>
-      <div class="incl" style="margin-top:1px;border-top:none;border-radius:0 0 14px 14px"><div class="inc wide"><span class="tag">+ 함께 드려요</span><h3>터진 글 생성기</h3><p>제 스레드 글 2,232개를 분석해 뽑은 공식 12개로, 소재 한 줄만 넣으면 초안 3개가 나옵니다. 코칭이 끝난 뒤에도 혼자 계속 쓸 수 있게 드립니다.</p></div></div>
-      <p class="unlimited">이 모든 걸 30일 동안 <span>무제한으로</span></p>
-    </div>
-  </section>
-
-  <!-- AFTER -->
-  <section id="after">
-    <div class="wrap">
-      <p class="eyebrow">30일 후</p>
-      <h2>한 달 후,<br>이런 게 남습니다</h2>
-      <p class="lede">코칭은 30일로 끝나도, 그동안 만든 것은 계정과 손에 그대로 남습니다.</p>
-      <ol class="keeps">
-        <li><h3>30일 동안 쌓인 내 글</h3><p>첨삭받으며 다듬은 글들이 계정에 그대로 쌓여 있습니다.</p></li>
-        <li><h3>내 계정의 방향</h3><p>'무엇을 쓰는 사람'인지 한 문장으로 말할 수 있습니다.</p></li>
-        <li><h3>반응을 읽는 눈</h3><p>어떤 글이 왜 반응을 얻는지 스스로 판단할 수 있습니다.</p></li>
-        <li><h3>혼자서도 굴러가는 루틴</h3><p>나에게 맞는 글쓰기 루틴과 다음 달 운영 계획을 가져갑니다.</p></li>
+      <p class="eyebrow">진행 과정</p>
+      <h2>30일, 이렇게 진행됩니다</h2>
+      <p class="lede">단계마다 손에 쥐는 결과물이 있습니다. 혼자 고민하는 시간 없이, 정해진 순서대로 계정이 만들어집니다.</p>
+      <ol class="proc">
+        <li>
+          <div class="dot"><svg class="ic"><use href="#i-search"/></svg></div>
+          <div class="pcard">
+            <span class="when">STEP 1 · 시작</span>
+            <h3>1:1 심층 컨설팅</h3>
+            <p>지금 계정을 진단하고, 내가 가진 경험과 강점, 스레드를 하는 목적을 함께 정리합니다.</p>
+            <div class="how"><span><svg class="ic"><use href="#i-pin"/></svg>가급적 오프라인</span><span><svg class="ic"><use href="#i-video"/></svg>어려우면 줌</span></div>
+            <div class="got"><b><svg class="ic"><use href="#i-check"/></svg>받는 것</b><span>계정 진단</span><span>운영 목표</span></div>
+          </div>
+        </li>
+        <li>
+          <div class="dot"><svg class="ic"><use href="#i-user"/></svg></div>
+          <div class="pcard">
+            <span class="when">STEP 2 · 컨설팅 후</span>
+            <h3>퍼스널 브랜딩 설계</h3>
+            <p>어떤 사람으로 기억될지 한 줄 콘셉트를 정하고, 닉네임 · 프로필 소개글 · 고정글을 시안으로 드립니다.</p>
+            <div class="got"><b><svg class="ic"><use href="#i-check"/></svg>받는 것</b><span>한 줄 콘셉트</span><span>프로필 시안</span></div>
+          </div>
+        </li>
+        <li>
+          <div class="dot"><svg class="ic"><use href="#i-file"/></svg></div>
+          <div class="pcard">
+            <span class="when">STEP 3 · 첫 주</span>
+            <h3>맞춤 콘텐츠 기획</h3>
+            <p>내 일과 경험에서 쓸 거리를 찾아 콘텐츠 리스트로 정리하고, 반응이 검증된 글 공식으로 샘플 글을 써 드립니다.</p>
+            <div class="got"><b><svg class="ic"><use href="#i-check"/></svg>받는 것</b><span>1차 컨설팅 보고서</span><span>글감 리스트</span><span>샘플 글</span></div>
+          </div>
+        </li>
+        <li>
+          <div class="dot"><svg class="ic"><use href="#i-msg"/></svg></div>
+          <div class="pcard">
+            <span class="when">STEP 4 · 30일 내내</span>
+            <h3>1:1 밀착 피드백</h3>
+            <p>단체방 없이 나만의 1:1 톡방에서 쓰는 글마다 첨삭하고, 조회수 · 댓글을 보며 다음 글 방향을 잡습니다. 글로 풀기 어려운 고민은 전화나 줌으로 이야기합니다.</p>
+            <div class="how"><span><svg class="ic"><use href="#i-pen"/></svg>글 첨삭</span><span><svg class="ic"><use href="#i-chart"/></svg>반응 분석</span><span><svg class="ic"><use href="#i-phone"/></svg>카톡 · 전화 · 줌</span><span>횟수 제한 없음</span></div>
+            <div class="got"><b><svg class="ic"><use href="#i-check"/></svg>받는 것</b><span>첨삭받은 내 글</span><span>30일 미션 10개</span></div>
+            <details class="missions">
+              <summary><svg class="ic" style="width:18px;height:18px;color:var(--accent)"><use href="#i-flag"/></svg>30일 미션 10개 보기</summary>
+              <ol>
+                <li><b>01</b>프로필 4줄 완성<em>W1</em></li>
+                <li><b>02</b>내 계정 한 문장 정하기<em>W1</em></li>
+                <li><b>03</b>첫 글 발행 + 첨삭 반영<em>W1</em></li>
+                <li><b>04</b>글감 30개 목록<em>W2</em></li>
+                <li><b>05</b>7일 연속 발행<em>W2</em></li>
+                <li><b>06</b>첫 문장 3가지 버전<em>W2</em></li>
+                <li><b>07</b>잘된 글 3개 역설계<em>W3</em></li>
+                <li><b>08</b>내 글 반응 분석<em>W3</em></li>
+                <li><b>09</b>타깃 계정 댓글 20개<em>W3</em></li>
+                <li><b>10</b>30일 회고 + 다음 달 계획<em>W4</em></li>
+              </ol>
+            </details>
+          </div>
+        </li>
+        <li>
+          <div class="dot"><svg class="ic"><use href="#i-trend"/></svg></div>
+          <div class="pcard">
+            <span class="when">STEP 5 · 30일 이후</span>
+            <h3>혼자서도 굴러가는 계정</h3>
+            <p>30일을 돌아보고 다음 달 운영 계획을 함께 세웁니다. 코칭이 끝나도 터진 글 생성기로 계속 쓸 수 있습니다.</p>
+            <div class="got"><b><svg class="ic"><use href="#i-check"/></svg>받는 것</b><span>다음 달 운영 계획</span><span>터진 글 생성기</span></div>
+          </div>
+        </li>
       </ol>
+    </div>
+  </section>
+
+  <!-- REPORT -->
+  <section id="report" class="soft">
+    <div class="wrap">
+      <p class="eyebrow">받는 결과물</p>
+      <h2>컨설팅이 끝나면<br>이런 보고서를 드립니다</h2>
+      <p class="lede">계정 방향부터 프로필, 쓸 글 목록, 바로 올릴 샘플 글까지 한 권에 담아 드립니다.</p>
+      <p class="report-note"><svg class="ic"><use href="#i-info"/></svg>가상의 고객(10년 차 동네 필라테스 원장)으로 만든 예시입니다</p>
+
+      <div class="pages">
+        <div class="page">
+          <div class="ph"><span class="pn">01</span><b>계정 방향 요약</b></div>
+          <p class="one">"허리 아픈 직장인의 자세를 바로잡아 주는 필라테스 원장"</p>
+          <ul class="kv">
+            <li><small>강점</small><span><b>회원 300명</b>을 직접 가르친 10년 경험</span></li>
+            <li><small>타깃</small><span>하루 종일 앉아서 일하는 <b>직장인</b></span></li>
+            <li><small>목표</small><span>스레드 → <b>체험 수업 문의</b></span></li>
+            <li><small>톤</small><span>동네 원장님처럼 편하게, 전문 용어는 쉽게</span></li>
+          </ul>
+        </div>
+
+        <div class="page">
+          <div class="ph"><span class="pn">02</span><b>프로필 시안</b></div>
+          <div class="prof">
+            <div class="prof-top"><div class="av">하</div><div><b>바른자세 원장 | 하린</b><small>@barun_harin</small></div></div>
+            <p>10년째 동네 필라테스 원장<br>회원 300명의 허리를 보며 알게 된 자세 이야기<br>직장인을 위한 5분 스트레칭 매일 공유<br>체험 수업은 DM 주세요</p>
+            <span class="tag">누구 · 무엇을 돕는지 · 왜 팔로우 · 어디로 문의</span>
+          </div>
+        </div>
+
+        <div class="page">
+          <div class="ph"><span class="pn">03</span><b>콘텐츠 리스트</b></div>
+          <ul class="clist">
+            <li><span class="cat">정체성</span>회사원이던 내가 필라테스 원장이 된 이유</li>
+            <li><span class="cat">정보</span>의자에서 3분, 허리 풀리는 자세 3가지</li>
+            <li><span class="cat">공감</span>하루 종일 앉아 있는 쓰친들 있어?</li>
+            <li><span class="cat">일상</span>오늘 수업에서 70대 회원님이 하신 말</li>
+            <li><span class="cat">성과</span>회원님 거북목이 3개월 만에 달라진 이야기</li>
+            <li class="more">… 카테고리별로 계속</li>
+          </ul>
+        </div>
+
+        <div class="page">
+          <div class="ph"><span class="pn">04</span><b>샘플 글</b></div>
+          <div class="post">
+            <div class="who"><div class="av">하</div><b>barun_harin</b><small>방금</small></div>
+            <p>쓰친들, 하루 종일 앉아 있다가
+일어날 때 허리 뻐근한 사람 있어?
+
+10년 동안 회원님들 허리를 보면서 알게 된 건
+대부분 운동 부족보다 앉는 자세 문제라는 거야
+
+1. 엉덩이를 의자 끝까지 붙이기
+2. 발바닥 전체로 바닥 누르기
+3. 50분마다 일어나서 기지개 한 번
+
+내일은 퇴근길 스트레칭 알려줄게</p>
+            <div class="meta"><span><svg class="ic"><use href="#i-heart"/></svg>좋아요</span><span><svg class="ic"><use href="#i-msg"/></svg>댓글</span></div>
+            <span class="formula">터진 글 공식 · 저장각 번호 리스트</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="ba">
+        <div class="ba-h"><div>코칭 전</div><div></div><div>한 달 뒤</div></div>
+        <div class="ba-r"><div class="bf">수업 시간표 · 이벤트 공지만 올리는 계정</div><div class="ar"><svg class="ic"><use href="#i-arrow"/></svg></div><div class="af">'직장인 허리 이야기 하는 원장'으로 기억되는 계정</div></div>
+        <div class="ba-r"><div class="bf">프로필: ○○필라테스 공식 계정</div><div class="ar"><svg class="ic"><use href="#i-arrow"/></svg></div><div class="af">누구를 어떻게 돕는지 보이는 프로필 4줄</div></div>
+        <div class="ba-r"><div class="bf">뭘 쓸지 몰라 일주일에 한 번</div><div class="ar"><svg class="ic"><use href="#i-arrow"/></svg></div><div class="af">글감 리스트를 보고 꾸준히 쓰는 루틴</div></div>
+      </div>
+      <p class="foot">실제 보고서는 1:1 컨설팅 내용을 바탕으로 대표님 계정과 경험에 맞춰 만듭니다.</p>
+    </div>
+  </section>
+
+  <!-- FIT -->
+  <section id="fit">
+    <div class="wrap">
+      <p class="eyebrow">이런 분께 맞습니다</p>
+      <h2>진짜 열심히 할 분만<br>신청해 주세요</h2>
+      <p class="lede">한 번에 다섯 분까지만 함께하기 때문에, 끝까지 쓸 분께 자리를 드리고 싶습니다.</p>
+      <div class="two">
+        <div class="yes">
+          <h3><svg class="ic"><use href="#i-check"/></svg>이런 분께 맞습니다</h3>
+          <ul>
+            <li><svg class="ic"><use href="#i-check"/></svg>스레드를 시작했지만 무엇을 써야 할지 막막한 분</li>
+            <li><svg class="ic"><use href="#i-check"/></svg>강의는 들었는데 혼자 실행하다 멈춘 분</li>
+            <li><svg class="ic"><use href="#i-check"/></svg>스레드로 나와 내 일을 알리고 싶은 사업가 · 프리랜서 · 강사</li>
+            <li><svg class="ic"><use href="#i-check"/></svg>한 달 동안 꾸준히 글을 올릴 의지가 있는 분</li>
+          </ul>
+        </div>
+        <div class="no">
+          <h3><svg class="ic"><use href="#i-x"/></svg>이런 분께는 맞지 않습니다</h3>
+          <ul>
+            <li><svg class="ic"><use href="#i-x"/></svg>글은 쓰지 않고 방법만 듣고 싶은 분</li>
+            <li><svg class="ic"><use href="#i-x"/></svg>계정 운영을 통째로 맡기고 싶은 분 (운영대행 문의)</li>
+            <li><svg class="ic"><use href="#i-x"/></svg>한 달 안에 팔로워 숫자만 빠르게 늘리고 싶은 분</li>
+          </ul>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -485,7 +592,7 @@
   </section>
 
   <!-- REVIEWS -->
-  <section id="reviews">
+  <section id="reviews" class="soft">
     <div class="wrap">
       <p class="eyebrow">먼저 받아본 분들</p>
       <h2>1:1로 봐드렸더니<br>방향이 선명해졌습니다</h2>
@@ -517,95 +624,24 @@
       <p class="eyebrow">가격</p>
       <h2>첫 1~2달만 제대로 하면,<br>그다음은 혼자 합니다</h2>
       <p class="lede">스레드는 평생 배울 게 아닙니다. 처음 한두 달만 제대로 하면 감이 잡히고, 그다음부터는 혼자 굴러갑니다. 그 첫 달을 옆에서 함께합니다.</p>
-      <div class="price">
-        <div class="pl">30일 밀착 코칭</div>
-        <div class="pv fig">300,000<small>원</small></div>
-        <p class="pd">계정 분석 · 기획 · 첨삭 · 분석 30일 무제한</p>
-        <div class="daily">하루 <span class="fig">10,000</span>원</div>
+      <div class="price-wrap">
+        <div class="price">
+          <div class="pl">스레드 30일 밀착 무제한 코칭</div>
+          <div class="pv num">300,000<small>원</small></div>
+          <div><span class="daily">하루 <span class="num">10,000</span>원</span></div>
+        </div>
+        <ul class="incl">
+          <li><span class="ib"><svg class="ic"><use href="#i-search"/></svg></span>1:1 심층 컨설팅 (오프라인 · 줌)<span class="ok">포함</span></li>
+          <li><span class="ib"><svg class="ic"><use href="#i-user"/></svg></span>한 줄 콘셉트 · 프로필 시안<span class="ok">포함</span></li>
+          <li><span class="ib"><svg class="ic"><use href="#i-file"/></svg></span>1차 컨설팅 보고서 (글감 · 샘플 글)<span class="ok">포함</span></li>
+          <li><span class="ib"><svg class="ic"><use href="#i-msg"/></svg></span>30일 1:1 첨삭 · 반응 분석<span class="ok">무제한</span></li>
+          <li><span class="ib"><svg class="ic"><use href="#i-spark"/></svg></span>터진 글 생성기<span class="ok">계속 사용</span></li>
+        </ul>
       </div>
-      <ul class="compare">
-        <li><span>1:1 계정 분석 · 성장 전략 컨설팅</span><span class="ok">✓ 포함</span></li>
-        <li><span>콘텐츠 기획 · 브랜딩 방향 설정</span><span class="ok">✓ 포함</span></li>
-        <li><span>글쓰기 첨삭 · 피드백 (30일 무제한)</span><span class="ok">✓ 포함</span></li>
-        <li><span>조회수 · 댓글 분석 및 개선 (30일 무제한)</span><span class="ok">✓ 포함</span></li>
-        <li><span>터진 글 생성기 (코칭 후에도 계속)</span><span class="ok">✓ 제공</span></li>
-        <li><span>30일 밀착 코칭</span><span class="fig">300,000원</span></li>
-      </ul>
-      <div class="cta-row" style="justify-content:center">
-        <a class="btn" href="https://www.latpeed.com/products/URt8I">바로 신청하기 <small style="font-weight:500;opacity:.85">(할부 가능)</small></a>
+      <div class="cta-row">
+        <a class="btn" href="https://www.latpeed.com/products/URt8I">바로 신청하기 <small>(할부 가능)</small></a>
         <a class="btn btn--ghost" href="https://docs.google.com/forms/d/e/1FAIpQLSfB6KtB7PxEZqD3fmUP1BtW800Knm3FZt5BbAGUET7HrfLJcw/viewform">계좌이체로 신청하기</a>
         <a class="btn btn--ghost" href="https://www.threads.net/@ceo_jinuk" target="_blank" rel="noopener">DM으로 먼저 상담하기</a>
-      </div>
-      <p class="footnote">한 번 진단받고 끝나는 게 아니라, 한 달 내내 쓰는 글마다 함께 봅니다. 30일 동안 함께 끝낼 미션 10개는 아래에서 확인하세요.</p>
-    </div>
-  </section>
-
-  <!-- MISSION -->
-  <section id="mission">
-    <div class="wrap">
-      <p class="eyebrow">30일 미션</p>
-      <h2>30일 동안<br>미션 10개를 함께 끝냅니다</h2>
-      <p class="lede">30일 뒤 손에 남아야 할 것들로 미션을 짰습니다. 하나씩 끝낼 때마다 1:1 톡방에 인증하시면 제가 확인합니다.</p>
-      <ol class="missions">
-        <li><span class="no">01</span><div><b>프로필 4줄 완성</b><span class="d">누구인지, 무엇을 돕는지, 왜 팔로우할지, 어디로 문의할지</span><span class="wk">WEEK 1</span></div></li>
-        <li><span class="no">02</span><div><b>내 계정 한 문장 정하기</b><span class="d">'나는 OO에 대해 쓰는 사람'을 한 문장으로</span><span class="wk">WEEK 1</span></div></li>
-        <li><span class="no">03</span><div><b>첫 글 발행 + 첨삭 반영</b><span class="d">첨삭받은 내용을 고쳐서 올리기</span><span class="wk">WEEK 1</span></div></li>
-        <li><span class="no">04</span><div><b>글감 30개 목록</b><span class="d">내 경험 · 일 · 고객 질문에서 꺼낸 글감</span><span class="wk">WEEK 2</span></div></li>
-        <li><span class="no">05</span><div><b>7일 연속 발행</b><span class="d">하루도 빠짐없이 일주일</span><span class="wk">WEEK 2</span></div></li>
-        <li><span class="no">06</span><div><b>첫 문장 3가지 버전</b><span class="d">같은 글을 첫 문장만 바꿔 세 번 써 보기</span><span class="wk">WEEK 2</span></div></li>
-        <li><span class="no">07</span><div><b>잘된 글 3개 역설계</b><span class="d">반응 좋은 글을 뜯어보고 내 이야기로 다시 쓰기</span><span class="wk">WEEK 3</span></div></li>
-        <li><span class="no">08</span><div><b>내 글 반응 분석</b><span class="d">반응 상위 3개와 하위 3개의 차이 정리</span><span class="wk">WEEK 3</span></div></li>
-        <li><span class="no">09</span><div><b>타깃 계정 댓글 20개</b><span class="d">내 고객이 모이는 계정 글에 구체적인 댓글 남기기</span><span class="wk">WEEK 3</span></div></li>
-        <li><span class="no">10</span><div><b>30일 회고 + 다음 달 계획</b><span class="d">회고 글을 발행하고 다음 달 루틴 정리</span><span class="wk">WEEK 4</span></div></li>
-      </ol>
-      <div class="refund-note"><p><b>미션은 숙제가 아니라 순서입니다</b> · 이 순서대로 한 달을 보내고 나면, 2개월 차부터는 터진 글 생성기와 함께 혼자서도 굴러갑니다.</p></div>
-    </div>
-  </section>
-
-  <!-- FLOW -->
-  <section id="flow">
-    <div class="wrap">
-      <p class="eyebrow">진행 방식</p>
-      <h2>만나서 방향을 잡고,<br>한 달 내내 곁에서 봅니다</h2>
-      <p class="lede">질문과 첨삭은 첫날부터 마지막 날까지 언제든 열려 있습니다.</p>
-      <ol class="flow">
-        <li><div class="wk">STEP<b>1</b></div><div><h3>1:1 컨설팅<span class="when">시작</span></h3><p>가급적 오프라인에서 직접 만나 계정을 분석하고, 브랜딩 방향과 한 달 목표를 정합니다. 거리상 만나기 어려우면 줌으로 진행합니다.</p></div></li>
-        <li><div class="wk">STEP<b>2</b></div><div><h3>1:1 톡방 개별 코칭<span class="when">30일</span></h3><p>단체방 없이 <strong>나만의 1:1 톡방</strong>에서 글 첨삭, 질문, 조회수 · 댓글 분석을 밀착으로 주고받습니다. 다른 사람 눈치 볼 필요 없이 내 계정에만 집중합니다.</p></div></li>
-        <li><div class="wk">STEP<b>3</b></div><div><h3>줌 · 전화 · 만남 보충 코칭<span class="when">필요할 때</span></h3><p>글로 풀기 어려운 고민은 줌이나 전화로 직접 이야기하며 보충합니다. 꼭 얼굴 보고 이야기해야 할 일이 생기면 다시 만나 함께 풉니다.</p></div></li>
-      </ol>
-      <div class="weeks" aria-label="주차별 중심">
-        <div><small>WEEK 1</small>계정 진단 · 방향 잡기</div>
-        <div><small>WEEK 2</small>글감 찾기 · 매일 쓰기</div>
-        <div><small>WEEK 3</small>반응 분석 · 고치기</div>
-        <div><small>WEEK 4</small>혼자서도 굴러가게</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FIT -->
-  <section id="fit">
-    <div class="wrap">
-      <p class="eyebrow">신청 전에</p>
-      <h2>진짜 열심히 할 분만<br>신청해 주세요</h2>
-      <p class="lede">한 번에 다섯 분까지만 함께하기 때문에, 끝까지 쓸 분께 자리를 드리고 싶습니다.</p>
-      <div class="two">
-        <div>
-          <p class="col-label good">이런 분께 맞습니다</p>
-          <ul class="marks yes">
-            <li>스레드를 시작했지만 무엇을 써야 할지 막막한 분</li>
-            <li>강의는 들었는데 혼자 실행하다 멈춘 분</li>
-            <li>스레드로 나와 내 일을 알리고 싶은 사업가 · 프리랜서 · 강사</li>
-            <li>한 달 동안 꾸준히 글을 올릴 의지가 있는 분</li>
-          </ul>
-        </div>
-        <div>
-          <p class="col-label bad">이런 분께는 맞지 않습니다</p>
-          <ul class="marks no">
-            <li>글은 쓰지 않고 방법만 듣고 싶은 분</li>
-            <li>계정 운영을 통째로 맡기고 싶은 분</li>
-            <li>한 달 안에 팔로워 숫자만 빠르게 늘리고 싶은 분</li>
-          </ul>
-        </div>
       </div>
     </div>
   </section>
@@ -616,10 +652,10 @@
       <p class="eyebrow">신청 방법</p>
       <h2>2기 모집,<br>12월 11일까지 신청받습니다</h2>
       <ol class="steps">
-        <li><b>신청서 작성</b>아래 버튼으로 간단히 작성</li>
-        <li><b>짧은 상담</b>계정 · 목표 · 시작일 확인</li>
-        <li><b>결제</b>계좌이체 또는 카드결제 후 자리 확정</li>
-        <li><b>30일 시작</b>1:1 컨설팅(오프라인 · 줌)부터</li>
+        <li><em>01</em><svg class="ic"><use href="#i-form"/></svg><b>신청</b><span>바로 신청 또는 계좌이체 신청서 작성</span></li>
+        <li><em>02</em><svg class="ic"><use href="#i-phone"/></svg><b>짧은 상담</b><span>계정 · 목표 · 시작일 확인</span></li>
+        <li><em>03</em><svg class="ic"><use href="#i-won"/></svg><b>결제</b><span>카드(할부) 또는 계좌이체 후 자리 확정</span></li>
+        <li><em>04</em><svg class="ic"><use href="#i-flag"/></svg><b>30일 시작</b><span>1:1 컨설팅부터</span></li>
       </ol>
       <div class="info">
         <dl>
@@ -631,28 +667,29 @@
         </dl>
       </div>
       <div class="cta-row">
-        <a class="btn" href="https://www.latpeed.com/products/URt8I">바로 신청하기 <small style="font-weight:500;opacity:.85">(할부 가능)</small></a>
+        <a class="btn" href="https://www.latpeed.com/products/URt8I">바로 신청하기 <small>(할부 가능)</small></a>
         <a class="btn btn--ghost" href="https://docs.google.com/forms/d/e/1FAIpQLSfB6KtB7PxEZqD3fmUP1BtW800Knm3FZt5BbAGUET7HrfLJcw/viewform">계좌이체로 신청하기</a>
         <a class="btn btn--ghost" href="https://www.threads.net/@ceo_jinuk" target="_blank" rel="noopener">DM으로 먼저 상담하기</a>
       </div>
-      <p class="footnote">5명이 차면 마감 전이라도 모집을 닫고, 다음 기수 대기 신청으로 받습니다. 환불은 시작 3일 전까지 전액, 2일 전~전날 50%, 시작 후에는 불가합니다.</p>
+      <p class="foot">5명이 차면 마감 전이라도 모집을 닫고, 다음 기수 대기 신청으로 받습니다. 환불은 시작 3일 전까지 전액, 2일 전~전날 50%, 시작 후에는 불가합니다.</p>
     </div>
   </section>
 
   <!-- FAQ -->
-  <section id="faq">
+  <section id="faq" class="soft">
     <div class="wrap">
       <p class="eyebrow">FAQ</p>
       <h2>자주 묻는 질문</h2>
       <div class="faq">
+        <details><summary>직접 글 쓰는 것 말고, 무엇을 도와주나요?</summary><div class="a"><p>계정 방향과 프로필 설계, 글감 리스트, 샘플 글이 담긴 보고서를 먼저 드립니다. 그다음 30일 동안 쓰는 글마다 첨삭하고 반응을 함께 봅니다. 글은 직접 쓰시고, 무엇을 어떻게 쓸지는 같이 정합니다.</p></div></details>
+        <details><summary>바빠서 시간이 많지 않은데 괜찮을까요?</summary><div class="a"><p>괜찮습니다. 글감 리스트와 샘플 글을 먼저 드리기 때문에 '오늘 뭘 쓰지' 고민하는 시간이 크게 줄어듭니다. 짧은 글부터 시작해도 충분하고, 일정에 맞춰 속도를 함께 조절합니다.</p></div></details>
+        <details><summary>홍보 티 안 나게 운영할 수 있나요?</summary><div class="a"><p>네. 제품 홍보보다 대표님의 이야기와 경험으로 신뢰를 쌓는 방향으로 설계합니다. 이미 브랜드 공식 계정이 있는 분이라면, 스레드는 대표 개인 브랜딩 계정으로 잡아 드립니다.</p></div></details>
         <details><summary>무제한이면 정말 몇 번이든 물어봐도 되나요?</summary><div class="a"><p>네. 30일 동안 질문, 글 첨삭, 반응 분석 요청에 횟수 제한이 없습니다. 글을 쓰다 막히는 순간 바로 보내주시면 됩니다.</p></div></details>
-        <details><summary>컨설팅은 꼭 만나서 하나요?</summary><div class="a"><p>가급적 오프라인에서 직접 만나 진행합니다. 거리상 어려우시면 줌으로 진행하고, 이후 한 달은 1:1 톡방으로 소통하며 필요할 때 줌이나 전화로 보충 코칭합니다. 코칭 중에도 직접 만나 이야기하는 게 필요하면 일정을 맞춰 다시 만납니다.</p></div></details>
-        <details><summary>스레드를 아직 시작도 안 했는데 괜찮을까요?</summary><div class="a"><p>괜찮습니다. 첫 주 1:1 컨설팅에서 계정 방향부터 같이 정하고, 첫 글을 쓰는 것부터 함께합니다.</p></div></details>
+        <details><summary>컨설팅은 꼭 만나서 하나요?</summary><div class="a"><p>가급적 오프라인에서 직접 만나 진행합니다. 거리상 어려우시면 줌으로 진행하고, 이후 한 달은 1:1 톡방으로 소통하며 필요할 때 전화나 줌으로 보충합니다.</p></div></details>
+        <details><summary>스레드를 아직 시작도 안 했는데 괜찮을까요?</summary><div class="a"><p>괜찮습니다. 1:1 컨설팅에서 계정 방향부터 같이 정하고, 첫 글을 쓰는 것부터 함께합니다.</p></div></details>
         <details><summary>스레드 강의와 무엇이 다른가요?</summary><div class="a"><p>강의는 방법을 한 번에 배우는 자리이고, 코칭은 그 방법을 내 계정에 한 달 동안 직접 적용하는 과정입니다. 내가 쓴 글을 기준으로 피드백을 받습니다.</p></div></details>
-        <details><summary>왜 소수 정예 5명만 받나요?</summary><div class="a"><p>무제한으로 첨삭하고 답하려면 한 사람에게 쓸 시간이 충분해야 합니다. 밀착 코칭의 질을 지키려고 인원을 5명으로 정했습니다.</p></div></details>
+        <details><summary>왜 5명만 받나요?</summary><div class="a"><p>무제한으로 첨삭하고 답하려면 한 사람에게 쓸 시간이 충분해야 합니다. 밀착 코칭의 질을 지키려고 인원을 5명으로 정했습니다.</p></div></details>
         <details><summary>계정 운영을 대신 해주시나요?</summary><div class="a"><p>이 프로그램은 직접 쓰는 힘을 기르는 코칭입니다. 운영 대행이 필요하시면 별도로 문의해 주세요.</p></div></details>
-        <details><summary>코칭이 끝나면 어떻게 하나요?</summary><div class="a"><p>30일 동안 감을 잡고, 그다음은 함께 드리는 터진 글 생성기로 혼자 계속 쓰시면 됩니다. 처음 한두 달만 제대로 하면 혼자서도 충분히 굴러갑니다.</p></div></details>
-        <details><summary>언제 시작하나요?</summary><div class="a"><p>2기는 12월 14일(월)에 시작합니다. 신청은 12월 11일(금)까지 받고, 5명이 차면 그 전에 마감합니다.</p></div></details>
         <details><summary>환불 규정은 어떻게 되나요?</summary><div class="a"><p>시작 3일 전까지는 전액 환불, 시작 2일 전부터 전날까지는 50% 환불됩니다. 코칭이 시작된 뒤에는 환불되지 않습니다. 다섯 자리만 운영하기 때문에 한 자리가 비면 다른 분이 기회를 잃기 때문입니다.</p></div></details>
       </div>
     </div>
@@ -664,9 +701,9 @@
       <p class="pull">글을 쓰다 막히면 물어보고, 반응이 안 나오면 함께 고민합니다</p>
       <p class="sub">2기는 12월 14일(월) 시작, 12월 11일(금) 마감입니다. 5명이 차면 먼저 마감합니다.</p>
       <div class="cta-row">
-        <a class="btn btn--light" href="https://www.latpeed.com/products/URt8I">바로 신청하기 <small style="font-weight:500;opacity:.85">(할부 가능)</small></a>
-        <a class="btn btn--ghost-light" href="https://docs.google.com/forms/d/e/1FAIpQLSfB6KtB7PxEZqD3fmUP1BtW800Knm3FZt5BbAGUET7HrfLJcw/viewform">계좌이체로 신청하기</a>
-        <a class="btn btn--ghost-light" href="https://www.threads.net/@ceo_jinuk" target="_blank" rel="noopener">DM으로 먼저 상담하기</a>
+        <a class="btn" href="https://www.latpeed.com/products/URt8I">바로 신청하기 <small>(할부 가능)</small></a>
+        <a class="btn btn--ghost" href="https://docs.google.com/forms/d/e/1FAIpQLSfB6KtB7PxEZqD3fmUP1BtW800Knm3FZt5BbAGUET7HrfLJcw/viewform">계좌이체로 신청하기</a>
+        <a class="btn btn--ghost" href="https://www.threads.net/@ceo_jinuk" target="_blank" rel="noopener">DM으로 먼저 상담하기</a>
       </div>
     </div>
   </section>
@@ -676,54 +713,37 @@
   <div class="wrap">
     <b>스레드 30일 밀착 무제한 코칭</b> · 코치 서진욱 (@ceo_jinuk)<br>
     스텝업컴퍼니 · 문의 010-9123-2789<br>
-    후기는 수강생이 직접 작성한 글에서 발췌했으며, 이름 일부를 가렸습니다.
+    후기는 수강생이 직접 작성한 글에서 발췌했으며, 이름 일부를 가렸습니다. 보고서 예시는 가상의 고객으로 만든 샘플입니다.
   </div>
 </footer>
 
 <div class="stickybar" id="stickybar">
-  <div class="t">스레드 30일 밀착 코칭 · 2기 12/11 마감<span>300,000원 · 30일 코칭 + 터진 글 생성기</span></div>
+  <div class="t">스레드 30일 밀착 코칭 · 2기 12/11 마감<span>300,000원 · 보고서 + 30일 1:1 피드백</span></div>
   <a class="btn" href="#apply">신청하기</a>
 </div>
 
 <script>
-  (function () {
-    var cal = document.getElementById('cal');
-    for (var d = 1; d <= 30; d++) {
-      var i = document.createElement('i');
-      i.className = 'on';
-      i.textContent = d;
-      cal.appendChild(i);
-    }
-
-    var bar = document.getElementById('stickybar');
-    var hero = document.querySelector('.hero');
-    var apply = document.getElementById('apply');
-    function onScroll() {
-      var pastHero = hero.getBoundingClientRect().bottom < 0;
-      var r = apply.getBoundingClientRect();
-      var atApply = r.top < window.innerHeight && r.bottom > 0;
-      bar.classList.toggle('show', pastHero && !atApply);
-    }
-    window.addEventListener('scroll', onScroll, { passive: true });
-    onScroll();
-
-    document.querySelectorAll('.copy').forEach(function (b) {
-      b.addEventListener('click', function () {
-        var el = document.getElementById(b.dataset.copy);
-        var text = el.textContent.trim();
-        function selectIt() {
-          var r = document.createRange(); r.selectNodeContents(el);
-          var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
-        }
-        try {
-          navigator.clipboard.writeText(text).then(function () {
-            b.textContent = '복사됨';
-            setTimeout(function () { b.textContent = '복사'; }, 1500);
-          }, selectIt);
-        } catch (e) { selectIt(); }
-      });
+(function () {
+  var bar = document.getElementById('stickybar');
+  var hero = document.querySelector('.hero');
+  var apply = document.getElementById('apply');
+  function onScroll() {
+    var pastHero = hero.getBoundingClientRect().bottom < 0;
+    var r = apply.getBoundingClientRect();
+    var atApply = r.top < window.innerHeight && r.bottom > 0;
+    bar.classList.toggle('show', pastHero && !atApply);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  document.querySelectorAll('.copy').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var el = document.getElementById(b.dataset.copy);
+      var text = el.textContent.trim();
+      function selectIt() { var r = document.createRange(); r.selectNodeContents(el); var s = window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+      try { navigator.clipboard.writeText(text).then(function () { b.textContent = '복사됨'; setTimeout(function () { b.textContent = '복사'; }, 1500); }, selectIt); } catch (e) { selectIt(); }
     });
-  })();
+  });
+})();
 </script>
 </body>
 </html>
