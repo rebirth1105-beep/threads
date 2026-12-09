@@ -1,4 +1,4 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="ko">
 <head>
 <meta charset="utf-8">
@@ -71,7 +71,7 @@ h2{margin:0 0 16px;font-size:clamp(28px,4.6vw,42px);line-height:1.3;font-weight:
 .kicker{display:inline-flex;align-items:center;gap:8px;margin:0 0 22px;padding:7px 14px;border-radius:999px;background:var(--accent-soft);color:var(--accent-d);font-size:14px;font-weight:700}
 .kicker i{width:8px;height:8px;border-radius:50%;background:var(--accent);animation:blink 1.6s infinite}
 @keyframes blink{50%{opacity:.25}}
-.hero h1{margin:0 0 20px;font-size:clamp(36px,7vw,62px);line-height:1.2;font-weight:800;letter-spacing:-.04em}
+.hero h1{margin:0 0 20px;font-size:clamp(36px,5.4vw,54px);line-height:1.2;font-weight:800;letter-spacing:-.04em}
 .hero h1 em{font-style:normal;color:var(--accent)}
 .promise{margin:0;font-size:clamp(17px,2.2vw,20px);color:var(--ink2);max-width:620px}
 .promise b{color:var(--ink)}
@@ -284,6 +284,37 @@ footer{padding:36px 0 110px;font-size:13px;color:var(--ink3);line-height:1.8}
 .stickybar .t{font-weight:700;font-size:14.5px;line-height:1.4}
 .stickybar .t span{display:block;font-weight:500;font-size:12.5px;color:var(--on-navy2)}
 .stickybar .btn{margin-left:auto;min-height:44px;padding:0 20px;font-size:15px}
+/* hero phone */
+.hero-grid{display:grid;grid-template-columns:1.25fr .9fr;gap:48px;align-items:center}
+.phone{justify-self:end;width:100%;max-width:340px;background:#fff;border:10px solid #111827;border-radius:38px;box-shadow:0 30px 60px rgba(20,37,74,.18);overflow:hidden;transform:rotate(1.5deg)}
+.ph-bar{display:flex;align-items:center;justify-content:space-between;padding:14px 18px 10px;background:#b9cbe0;font-size:14px}
+.ph-bar span{font-size:11px;font-weight:800;background:#111827;color:#fff;padding:2px 8px;border-radius:6px}
+.chat{background:#b9cbe0;padding:6px 14px 18px;display:flex;flex-direction:column;gap:7px}
+.bub{max-width:82%;padding:8px 12px;border-radius:14px;font-size:13.5px;line-height:1.5}
+.bub.me{align-self:flex-end;background:#ffe94a;border-top-right-radius:4px}
+.bub.you{align-self:flex-start;background:#fff;border-top-left-radius:4px}
+.who-c{display:flex;align-items:center;gap:6px;font-size:12px;color:#374151;margin-top:2px}
+.av.sm{width:24px;height:24px;font-size:11px;background:linear-gradient(135deg,#14254a,#2f5bff);color:#fff}
+.draft{align-self:flex-end;max-width:86%;background:#fff;border-radius:12px;padding:9px 12px;font-size:12.5px;line-height:1.5;color:#6b7280;border:1px solid rgba(0,0,0,.06)}
+.draft small{display:block;font-size:10.5px;font-weight:800;color:#9ca3af;margin-bottom:2px;letter-spacing:.04em}
+.draft.fix{align-self:flex-start;color:#111827;font-weight:600;border:1.5px solid var(--accent)}
+.draft.fix small{color:var(--accent)}
+@media (max-width:860px){.hero-grid{grid-template-columns:1fr;gap:36px}.phone{justify-self:center;transform:none}}
+/* report cover */
+.cover-row{display:grid;grid-template-columns:300px 1fr;gap:44px;align-items:center;margin-bottom:36px}
+.cover{position:relative;height:380px}
+.cv-sheet{position:absolute;inset:0;border-radius:14px;background:#fff;border:1px solid var(--line)}
+.cv-sheet.s3{transform:translate(18px,14px) rotate(4deg);background:#e8edf7}
+.cv-sheet.s2{transform:translate(9px,7px) rotate(2deg);background:#f3f6fb}
+.cv-sheet.s1{background:linear-gradient(160deg,#14254a 0%,#1d3466 62%,#2f5bff 140%);color:#fff;padding:30px 26px;display:flex;flex-direction:column;box-shadow:0 20px 40px rgba(20,37,74,.25);border:0}
+.cv-tag{font-family:"Inter";font-size:10.5px;font-weight:800;letter-spacing:.14em;color:#ff8a91}
+.cv-title{margin-top:14px;font-size:28px;font-weight:800;line-height:1.25;letter-spacing:-.03em}
+.cv-for{margin-top:6px;font-size:15px;color:#c9d4ee;font-weight:600}
+.cv-toc{list-style:none;margin:auto 0 0;padding:16px 0 0;border-top:1px solid rgba(255,255,255,.18);display:grid;gap:5px;font-size:13px;color:#dbe3f5}
+.cv-foot{margin-top:16px;font-size:11px;color:#a7b5d6}
+.cover-text h3{margin:0 0 12px;font-size:clamp(22px,3vw,28px);font-weight:800;line-height:1.35;letter-spacing:-.03em}
+.cover-text p{margin:0;color:var(--ink2);font-size:16px}
+@media (max-width:760px){.cover-row{grid-template-columns:1fr;gap:28px}.cover{width:260px;height:340px;margin:0 auto}}
 </style>
 </head>
 <body>
@@ -334,9 +365,25 @@ footer{padding:36px 0 110px;font-size:13px;color:var(--ink3);line-height:1.8}
   <!-- HERO -->
   <section class="hero">
     <div class="wrap">
-      <p class="kicker"><i></i>2기 모집 중 · 12월 14일(월) 시작 · 12월 11일(금) 마감</p>
-      <h1>스레드 계정,<br>한 달 동안 <em>같이 만듭니다</em></h1>
-      <p class="promise">계정 방향을 잡고, 쓸 글을 같이 정하고, <b>30일 동안 쓰는 글마다 1:1로 봐드립니다.</b> 첫 한 달은 저를 마음껏 괴롭히세요.</p>
+      <div class="hero-grid">
+        <div>
+          <p class="kicker"><i></i>2기 모집 중 · 12월 14일(월) 시작 · 12월 11일(금) 마감</p>
+          <h1>스레드 계정,<br>한 달 동안 <em>같이 만듭니다</em></h1>
+          <p class="promise">계정 방향을 잡고, 쓸 글을 같이 정하고, <b>30일 동안 쓰는 글마다 1:1로 봐드립니다.</b> 첫 한 달은 저를 마음껏 괴롭히세요.</p>
+        </div>
+        <div class="phone" aria-label="1:1 톡방 코칭 예시 화면">
+          <div class="ph-bar"><b>1:1 코칭 톡방</b><span>예시</span></div>
+          <div class="chat">
+            <div class="bub me">대표님, 오늘 쓴 글 봐주실 수 있나요?</div>
+            <div class="draft"><small>초안</small>종합소득세 신고 전에 꼭 챙길 것들을 정리해 봤습니다. 첫째, 사업용 카드는…</div>
+            <div class="who-c"><span class="av sm">서</span>서진욱 코치</div>
+            <div class="bub you">좋아요! 내용은 그대로 두고, 이 부분만 이렇게 고쳐서 올려볼까요?</div>
+            <div class="draft fix"><small>수정안</small>쓰친들, 5월 종소세 때마다 머리 아픈 사장님 있어?</div>
+            <div class="bub me">올렸더니 댓글이 계속 달려요 😮</div>
+            <div class="bub you">내일 쓸 글감도 같이 골라봐요 👍</div>
+          </div>
+        </div>
+      </div>
 
       <p class="gets-label">30일 동안 받는 것</p>
       <div class="gets">
@@ -455,25 +502,43 @@ footer{padding:36px 0 110px;font-size:13px;color:var(--ink3);line-height:1.8}
       <p class="eyebrow">받는 결과물</p>
       <h2>컨설팅이 끝나면<br>이런 보고서를 드립니다</h2>
       <p class="lede">계정 방향부터 프로필, 쓸 글 목록, 바로 올릴 샘플 글까지 한 권에 담아 드립니다.</p>
-      <p class="report-note"><svg class="ic"><use href="#i-info"/></svg>가상의 고객(10년 차 동네 필라테스 원장)으로 만든 예시입니다</p>
+      <p class="report-note"><svg class="ic"><use href="#i-info"/></svg>가상의 고객(개인사업자 전문 10년 차 세무사)으로 만든 예시입니다</p>
+
+      <div class="cover-row">
+        <div class="cover" aria-label="1차 컨설팅 보고서 표지 예시">
+          <div class="cv-sheet s3"></div><div class="cv-sheet s2"></div>
+          <div class="cv-sheet s1">
+            <span class="cv-tag">THREADS COACHING REPORT</span>
+            <b class="cv-title">1차 컨설팅 보고서</b>
+            <span class="cv-for">정윤 세무사님</span>
+            <ul class="cv-toc"><li>01 계정 방향 요약</li><li>02 프로필 시안</li><li>03 콘텐츠 리스트</li><li>04 샘플 글</li><li>05 첫 주 과제</li></ul>
+            <span class="cv-foot">스레드 30일 밀착 코칭 · 예시</span>
+          </div>
+        </div>
+        <div class="cover-text">
+          <h3>컨설팅 내용을<br>한 권으로 정리해 드립니다</h3>
+          <p>만나서 나눈 이야기를 그대로 두지 않습니다. 계정 방향, 프로필, 쓸 글 목록, 바로 올릴 샘플 글을 보고서로 만들어 드려서, 첫 주부터 무엇을 할지 바로 알 수 있습니다.</p>
+          <div class="how"><span><svg class="ic"><use href="#i-file"/></svg>PDF 보고서</span><span><svg class="ic"><use href="#i-pen"/></svg>샘플 글 포함</span><span><svg class="ic"><use href="#i-flag"/></svg>첫 주 과제까지</span></div>
+        </div>
+      </div>
 
       <div class="pages">
         <div class="page">
           <div class="ph"><span class="pn">01</span><b>계정 방향 요약</b></div>
-          <p class="one">"허리 아픈 직장인의 자세를 바로잡아 주는 필라테스 원장"</p>
+          <p class="one">"사장님 세금, 어려운 말 없이 풀어주는 세무사"</p>
           <ul class="kv">
-            <li><small>강점</small><span><b>회원 300명</b>을 직접 가르친 10년 경험</span></li>
-            <li><small>타깃</small><span>하루 종일 앉아서 일하는 <b>직장인</b></span></li>
-            <li><small>목표</small><span>스레드 → <b>체험 수업 문의</b></span></li>
-            <li><small>톤</small><span>동네 원장님처럼 편하게, 전문 용어는 쉽게</span></li>
+            <li><small>강점</small><span><b>개인사업자 200곳</b>의 장부를 본 10년 경험</span></li>
+            <li><small>타깃</small><span>1인 사업자 · 자영업 <b>사장님</b></span></li>
+            <li><small>목표</small><span>스레드 → <b>기장 · 세무 상담 문의</b></span></li>
+            <li><small>톤</small><span>옆집 세무사처럼 편하게, 세법 용어는 사장님 말로</span></li>
           </ul>
         </div>
 
         <div class="page">
           <div class="ph"><span class="pn">02</span><b>프로필 시안</b></div>
           <div class="prof">
-            <div class="prof-top"><div class="av">하</div><div><b>바른자세 원장 | 하린</b><small>@barun_harin</small></div></div>
-            <p>10년째 동네 필라테스 원장<br>회원 300명의 허리를 보며 알게 된 자세 이야기<br>직장인을 위한 5분 스트레칭 매일 공유<br>체험 수업은 DM 주세요</p>
+            <div class="prof-top"><div class="av">윤</div><div><b>사장님 세무사 | 정윤</b><small>@tax_jeongyoon</small></div></div>
+            <p>10년 차 세무사 · 사장님 200곳의 장부를 봅니다<br>어려운 세금 이야기를 사장님 말로 풀어드려요<br>매주 '이번 달 놓치면 안 되는 세금' 공유<br>기장 · 상담은 DM 주세요</p>
             <span class="tag">누구 · 무엇을 돕는지 · 왜 팔로우 · 어디로 문의</span>
           </div>
         </div>
@@ -481,11 +546,11 @@ footer{padding:36px 0 110px;font-size:13px;color:var(--ink3);line-height:1.8}
         <div class="page">
           <div class="ph"><span class="pn">03</span><b>콘텐츠 리스트</b></div>
           <ul class="clist">
-            <li><span class="cat">정체성</span>회사원이던 내가 필라테스 원장이 된 이유</li>
-            <li><span class="cat">정보</span>의자에서 3분, 허리 풀리는 자세 3가지</li>
-            <li><span class="cat">공감</span>하루 종일 앉아 있는 쓰친들 있어?</li>
-            <li><span class="cat">일상</span>오늘 수업에서 70대 회원님이 하신 말</li>
-            <li><span class="cat">성과</span>회원님 거북목이 3개월 만에 달라진 이야기</li>
+            <li><span class="cat">정체성</span>회사원이던 내가 세무사가 된 이유</li>
+            <li><span class="cat">정보</span>종합소득세 신고 전, 사장님이 꼭 챙길 3가지</li>
+            <li><span class="cat">공감</span>영수증 정리하다 밤새운 사장님 있어?</li>
+            <li><span class="cat">일상</span>오늘 상담 온 카페 사장님이 한 말</li>
+            <li><span class="cat">성과</span>폐업 고민하던 사장님 장부를 같이 정리한 날</li>
             <li class="more">… 카테고리별로 계속</li>
           </ul>
         </div>
@@ -493,18 +558,18 @@ footer{padding:36px 0 110px;font-size:13px;color:var(--ink3);line-height:1.8}
         <div class="page">
           <div class="ph"><span class="pn">04</span><b>샘플 글</b></div>
           <div class="post">
-            <div class="who"><div class="av">하</div><b>barun_harin</b><small>방금</small></div>
-            <p>쓰친들, 하루 종일 앉아 있다가
-일어날 때 허리 뻐근한 사람 있어?
+            <div class="who"><div class="av">윤</div><b>tax_jeongyoon</b><small>방금</small></div>
+            <p>쓰친들, 5월 종소세 신고 때마다
+머리 아픈 사장님 있어?
 
-10년 동안 회원님들 허리를 보면서 알게 된 건
-대부분 운동 부족보다 앉는 자세 문제라는 거야
+10년 동안 사장님들 장부를 보면서 느낀 건
+신고 때 급하게 챙기면 이미 늦다는 거야
 
-1. 엉덩이를 의자 끝까지 붙이기
-2. 발바닥 전체로 바닥 누르기
-3. 50분마다 일어나서 기지개 한 번
+1. 사업용 카드 따로 쓰기
+2. 영수증은 그달에 바로 모아두기
+3. 경비 될지 애매하면 미리 물어보기
 
-내일은 퇴근길 스트레칭 알려줄게</p>
+다음엔 사장님들이 제일 많이 놓치는 경비 알려줄게</p>
             <div class="meta"><span><svg class="ic"><use href="#i-heart"/></svg>좋아요</span><span><svg class="ic"><use href="#i-msg"/></svg>댓글</span></div>
             <span class="formula">터진 글 공식 · 저장각 번호 리스트</span>
           </div>
@@ -513,8 +578,8 @@ footer{padding:36px 0 110px;font-size:13px;color:var(--ink3);line-height:1.8}
 
       <div class="ba">
         <div class="ba-h"><div>코칭 전</div><div></div><div>한 달 뒤</div></div>
-        <div class="ba-r"><div class="bf">수업 시간표 · 이벤트 공지만 올리는 계정</div><div class="ar"><svg class="ic"><use href="#i-arrow"/></svg></div><div class="af">'직장인 허리 이야기 하는 원장'으로 기억되는 계정</div></div>
-        <div class="ba-r"><div class="bf">프로필: ○○필라테스 공식 계정</div><div class="ar"><svg class="ic"><use href="#i-arrow"/></svg></div><div class="af">누구를 어떻게 돕는지 보이는 프로필 4줄</div></div>
+        <div class="ba-r"><div class="bf">세무 뉴스 링크만 공유하는 계정</div><div class="ar"><svg class="ic"><use href="#i-arrow"/></svg></div><div class="af">'사장님 세금 쉽게 푸는 세무사'로 기억되는 계정</div></div>
+        <div class="ba-r"><div class="bf">프로필: ○○세무회계 대표 세무사</div><div class="ar"><svg class="ic"><use href="#i-arrow"/></svg></div><div class="af">누구를 어떻게 돕는지 보이는 프로필 4줄</div></div>
         <div class="ba-r"><div class="bf">뭘 쓸지 몰라 일주일에 한 번</div><div class="ar"><svg class="ic"><use href="#i-arrow"/></svg></div><div class="af">글감 리스트를 보고 꾸준히 쓰는 루틴</div></div>
       </div>
       <p class="foot">실제 보고서는 1:1 컨설팅 내용을 바탕으로 대표님 계정과 경험에 맞춰 만듭니다.</p>
