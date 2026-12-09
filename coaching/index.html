@@ -343,6 +343,18 @@ footer{padding:36px 0 110px;font-size:13px;color:var(--ink3);line-height:1.8}
 .pcard>.ill img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
 .ill-tag{position:absolute;left:10px;bottom:10px;padding:3px 8px;border-radius:6px;background:rgba(17,24,39,.6);color:#fff;font-size:11px;font-weight:600}
 @media (max-width:760px){.pcard{grid-template-columns:1fr}.pcard>.ill{grid-column:1;grid-row:auto;max-width:none;margin-bottom:16px}}
+/* step5 boom mock */
+.pcard>.ill.boom{aspect-ratio:4/3;background:linear-gradient(160deg,#14254a,#0b1630);color:#fff;padding:18px 18px 14px;display:flex;flex-direction:column;gap:8px}
+.bm-head span{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:#aab6d3}
+.bm-head span .ic{width:14px;height:14px}
+.bm-head b{display:block;font-family:Inter,Pretendard,sans-serif;font-size:30px;font-weight:800;letter-spacing:-.02em;line-height:1.15}
+.bm-head em{font-style:normal;font-size:12px;font-weight:700;color:#ff7a84}
+.bm-chart{width:100%;flex:1;min-height:60px}
+.bm-toasts{display:flex;flex-wrap:wrap;gap:6px}
+.bm-toasts span{display:inline-flex;align-items:center;gap:5px;padding:5px 9px;border-radius:999px;background:rgba(255,255,255,.12);font-size:11.5px;font-weight:600;color:#dfe5f3}
+.bm-toasts .ic{width:13px;height:13px;color:#ff7a84}
+.bm-toasts b{color:#fff;font-family:Inter,Pretendard,sans-serif}
+.boom .ill-tag{left:auto;right:10px;top:10px;bottom:auto;background:rgba(255,255,255,.16)}
 </style>
 </head>
 <body>
@@ -536,7 +548,15 @@ footer{padding:36px 0 110px;font-size:13px;color:var(--ink3);line-height:1.8}
         <li>
           <div class="dot"><svg class="ic"><use href="#i-trend"/></svg></div>
           <div class="pcard">
-            <div class="ill"><img src="step-5.jpg" alt="고객이 사무실에서 휴대폰으로 글을 올리며 자신감 있게 웃는 장면" loading="lazy"><span class="ill-tag">예시 이미지</span></div>
+            <div class="ill boom" role="img" aria-label="게시물 조회수가 가파르게 올라가고 좋아요·댓글·팔로워 알림이 쌓이는 인사이트 화면 예시">
+              <div class="bm-head"><span><svg class="ic"><use href="#i-eye"/></svg>이 글 조회수</span><b>12.4만</b><em>▲ 조회수 급상승 중</em></div>
+              <svg class="bm-chart" viewBox="0 0 280 110" preserveAspectRatio="none"><defs><linearGradient id="bmg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff4d5a" stop-opacity=".55"/><stop offset="1" stop-color="#ff4d5a" stop-opacity="0"/></linearGradient></defs><path d="M0 104 L30 102 L60 100 L90 97 L120 95 L150 90 L175 82 L200 66 L225 44 L250 22 L280 6 L280 110 L0 110Z" fill="url(#bmg)"/><path d="M0 104 L30 102 L60 100 L90 97 L120 95 L150 90 L175 82 L200 66 L225 44 L250 22 L280 6" fill="none" stroke="#ff4d5a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="276" cy="7" r="5" fill="#fff" stroke="#ff4d5a" stroke-width="3"/></svg>
+              <div class="bm-toasts">
+                <span><svg class="ic"><use href="#i-heart"/></svg>좋아요 <b>+1,284</b></span>
+                <span><svg class="ic"><use href="#i-users"/></svg>팔로워 <b>+312</b></span>
+              </div>
+              <span class="ill-tag">예시 화면</span>
+            </div>
             <span class="when">STEP 5 · 30일 이후</span>
             <h3>혼자서도 굴러가는 계정</h3>
             <p>30일을 돌아보고 다음 달 운영 계획을 함께 세웁니다. 코칭이 끝나도 터진 글 생성기로 계속 쓸 수 있습니다.</p>
